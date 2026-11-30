@@ -1,7 +1,7 @@
 {
   "_generatedBy": "scripts/build-manager-stats.js",
   "_mode": "real",
-  "_generatedAt": "2026-11-29T00:01:42.669Z",
+  "_generatedAt": "2026-11-30T03:47:08.311Z",
   "_note": "本文件为构建产物。队长/转入/转出/持有率均来自 FPL 官方 API 的真实 picks 数据。统计轮次按官方 DDL 已过判定，不等待比赛结算；转会统计只纳入本轮 event_transfers > 0 的成员（开野卡/免费转会的成员本轮 event_transfers 恒为 0，故被自动排除）。",
   "_failures": [],
   "gameweek": 12,
@@ -89,7 +89,7 @@
         "name": "Cherki",
         "club": "MCI",
         "position": "MID",
-        "price": 7.8,
+        "price": 7.7,
         "count": 15
       }
     ],
@@ -131,7 +131,7 @@
         "name": "Evanilson",
         "club": "BOU",
         "position": "FWD",
-        "price": 6.6,
+        "price": 6.7,
         "count": 19
       }
     ],
@@ -204,7 +204,7 @@
         "name": "Van Hecke",
         "club": "TOT",
         "position": "DEF",
-        "price": 5.2,
+        "price": 5.3,
         "count": 171,
         "pct": "51.0"
       },
