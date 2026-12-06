@@ -1,12 +1,12 @@
 {
   "_generatedBy": "scripts/build-manager-stats.js",
   "_mode": "real",
-  "_generatedAt": "2026-12-06T00:51:26.001Z",
+  "_generatedAt": "2026-12-06T23:35:01.222Z",
   "_note": "本文件为构建产物。队长/转入/转出/持有率均来自 FPL 官方 API 的真实 picks 数据。统计轮次按官方 DDL 已过判定，不等待比赛结算；转会统计只纳入本轮 event_transfers > 0 的成员（开野卡/免费转会的成员本轮 event_transfers 恒为 0，故被自动排除）。",
   "_failures": [],
   "gameweek": 14,
   "previousGameweek": 13,
-  "participantCount": 336,
+  "participantCount": 337,
   "transferSampleCount": 177,
   "stats": {
     "transfersIn": [
@@ -108,7 +108,7 @@
         "club": "LEE",
         "position": "FWD",
         "price": 6.2,
-        "count": 49
+        "count": 50
       },
       {
         "id": 426,
@@ -142,8 +142,8 @@
         "club": "MCI",
         "position": "FWD",
         "price": 15.7,
-        "count": 290,
-        "pct": "86.3"
+        "count": 291,
+        "pct": "86.4"
       },
       {
         "id": 68,
@@ -151,8 +151,8 @@
         "club": "BOU",
         "position": "MID",
         "price": 7,
-        "count": 216,
-        "pct": "64.3"
+        "count": 217,
+        "pct": "64.4"
       },
       {
         "id": 115,
@@ -160,8 +160,8 @@
         "club": "BHA",
         "position": "DEF",
         "price": 5.7,
-        "count": 209,
-        "pct": "62.2"
+        "count": 210,
+        "pct": "62.3"
       },
       {
         "id": 166,
@@ -169,8 +169,8 @@
         "club": "AVL",
         "position": "FWD",
         "price": 7.2,
-        "count": 206,
-        "pct": "61.3"
+        "count": 207,
+        "pct": "61.4"
       },
       {
         "id": 366,
@@ -178,8 +178,8 @@
         "club": "LIV",
         "position": "MID",
         "price": 7.9,
-        "count": 206,
-        "pct": "61.3"
+        "count": 207,
+        "pct": "61.4"
       },
       {
         "id": 124,
@@ -187,8 +187,8 @@
         "club": "BHA",
         "position": "MID",
         "price": 6.4,
-        "count": 205,
-        "pct": "61.0"
+        "count": 206,
+        "pct": "61.1"
       },
       {
         "id": 112,
@@ -197,7 +197,7 @@
         "position": "DEF",
         "price": 5.3,
         "count": 155,
-        "pct": "46.1"
+        "pct": "46.0"
       },
       {
         "id": 40,
@@ -205,8 +205,8 @@
         "club": "CHE",
         "position": "MID",
         "price": 8,
-        "count": 150,
-        "pct": "44.6"
+        "count": 151,
+        "pct": "44.8"
       },
       {
         "id": 8,
@@ -215,7 +215,7 @@
         "position": "DEF",
         "price": 5.7,
         "count": 143,
-        "pct": "42.6"
+        "pct": "42.4"
       },
       {
         "id": 346,
@@ -223,8 +223,8 @@
         "club": "LEE",
         "position": "FWD",
         "price": 6.2,
-        "count": 136,
-        "pct": "40.5"
+        "count": 137,
+        "pct": "40.7"
       }
     ]
   }
