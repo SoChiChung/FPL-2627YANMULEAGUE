@@ -267,6 +267,14 @@
   color: var(--ink);
 }
 
+/* 替补席口径说明（不计入成绩 / Bench Boost 已计入） */
+.squad-group-note {
+  margin-left: 8px;
+  font-size: 11px;
+  letter-spacing: 0.04em;
+  color: var(--ink-4);
+}
+
 .player-list {
   list-style: none;
   margin: 0;
@@ -305,6 +313,12 @@
   font-weight: 700;
   color: var(--ink-3);
   font-variant-numeric: tabular-nums;
+}
+
+/* 替补未计分：展示官方原始得分，弱化处理以区别于计入总分的分数 */
+.player-points.is-uncounted {
+  font-weight: 600;
+  color: var(--ink-4);
 }
 
 .mark {

@@ -21,11 +21,16 @@ function renderPlayerRow(p) {
   const marks =
     (p.isCaptain ? '<span class="mark mark-c" title="队长（得分×2）">C</span>' : '') +
     (p.isViceCaptain ? '<span class="mark mark-vc" title="副队长">VC</span>' : '');
+  // 替补未计分时展示官方原始得分（uncountedPoints），而不是被乘成 0 的 points
+  const uncounted = p.uncountedPoints !== undefined;
+  const shown = uncounted ? p.uncountedPoints : p.points;
+  const pointsCls = `player-points${uncounted ? ' is-uncounted' : ''}`;
+  const pointsTitle = uncounted ? ' title="官方原始得分，替补未计入本轮总分"' : '';
   return `
     <li class="player">
       <span class="player-name">${escapeHtml(p.name)}${marks}</span>
       <span class="player-club">${escapeHtml(p.club)}</span>
-      <span class="player-points">${p.points}分</span>
+      <span class="${pointsCls}"${pointsTitle}>${shown}分</span>
     </li>`;
 }
 
@@ -67,9 +72,16 @@ export function renderSquad(container, squad, sourceLabel) {
       </div>`;
   }
   if (bench.length) {
+    // 官方口径：points_on_bench 是替补原始分之和；开 Bench Boost 时替补已计入总分
+    const benchSum = Number.isFinite(squad.benchPoints)
+      ? squad.benchPoints
+      : bench.reduce((sum, p) => sum + (p.uncountedPoints ?? 0), 0);
+    const benchNote = squad.benchCounted
+      ? '本轮开 Bench Boost · 替补计入成绩'
+      : `本轮替补共 ${benchSum} 分 · 不计入成绩`;
     html += `
       <div class="squad-group squad-group-bench">
-        <h4 class="squad-group-title">${BENCH_LABEL}</h4>
+        <h4 class="squad-group-title">${BENCH_LABEL}<span class="squad-group-note">${escapeHtml(benchNote)}</span></h4>
         <ul class="player-list">${bench.map(renderPlayerRow).join('')}</ul>
       </div>`;
   }

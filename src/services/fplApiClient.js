@@ -70,12 +70,17 @@ export function transformPicksToSquad({ fplId, gameweek, bootstrap, picks, live 
     const el = elements.get(pick.element);
     // FPL 位置缩写是 GKP，前端统一用 GK
     const position = (elementTypes.get(el?.element_type) ?? '?').replace('GKP', 'GK');
-    const points = (liveStats.get(pick.element)?.total_points ?? 0) * pick.multiplier;
+    // 官方 live 的 total_points 是「原始得分」；multiplier 体现队长倍数与替补是否计分。
+    // 替补（multiplier = 0）若直接把 points 写成 0，页面会显示成「替补 0 分」，
+    // 与官方原始得分（及颁奖图）不符，故另存 uncountedPoints 供展示。
+    const rawPoints = liveStats.get(pick.element)?.total_points ?? 0;
+    const counted = pick.multiplier > 0;
     const row = {
       name: el?.web_name ?? String(pick.element),
       position,
       club: teams.get(el?.team) ?? '',
-      points,
+      points: rawPoints * pick.multiplier,
+      ...(counted ? {} : { uncountedPoints: rawPoints }),
       isCaptain: pick.is_captain || undefined,
       isViceCaptain: pick.is_vice_captain || undefined,
     };
@@ -84,6 +89,12 @@ export function transformPicksToSquad({ fplId, gameweek, bootstrap, picks, live 
 
   const captain = players.find((p) => p.isCaptain);
   const vice = players.find((p) => p.isViceCaptain);
+
+  // 替补席口径（以官方返回为准）：
+  //   · benchPoints  = entry_history.points_on_bench（官方给的替补原始分之和）
+  //   · benchCounted = 开 Bench Boost 时替补 multiplier 为 1，分数已计入总分
+  const benchPoints = Number(picks?.entry_history?.points_on_bench ?? 0) || 0;
+  const benchCounted = bench.length > 0 && bench.every((p) => p.uncountedPoints === undefined);
 
   // 单轮成绩口径（联赛约定，2026-11-19 主人定）：
   //   单轮成绩 = 球员毛分之和 + 当轮转会扣分（扣分为负向，即净值）
@@ -105,5 +116,7 @@ export function transformPicksToSquad({ fplId, gameweek, bootstrap, picks, live 
     viceCaptain: vice?.name ?? null,
     players,
     bench,
+    benchPoints,
+    benchCounted,
   };
 }

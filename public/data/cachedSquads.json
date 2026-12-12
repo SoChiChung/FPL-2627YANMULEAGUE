@@ -1,7 +1,7 @@
 {
   "_generatedBy": "scripts/build-fpl-cache.js",
   "_mode": "real",
-  "_generatedAt": "2026-12-12T08:38:24.241Z",
+  "_generatedAt": "2026-12-12T08:44:55.406Z",
   "_note": "本文件为构建产物，由脚本生成后随仓库提交，前端只读；不要手工编辑。逐轮结算状态见各 squad 的 status 字段。全部数据均来自 FPL 官方 API，无任何 Mock 兜底。",
   "_failures": [],
   "squads": [
@@ -109,8 +109,10 @@
           "points": 1
         }
       ],
+      "benchPoints": 0,
+      "benchCounted": true,
       "status": "settled",
-      "fetchedAt": "2026-11-19T05:57:18.294Z"
+      "fetchedAt": "2026-12-12T08:44:48.347Z"
     },
     {
       "gameweek": 2,
@@ -216,8 +218,10 @@
           "points": 8
         }
       ],
+      "benchPoints": 0,
+      "benchCounted": true,
       "status": "settled",
-      "fetchedAt": "2026-11-19T05:57:18.400Z"
+      "fetchedAt": "2026-12-12T08:44:48.442Z"
     },
     {
       "gameweek": 3,
@@ -302,29 +306,35 @@
           "name": "Steele",
           "position": "GK",
           "club": "BHA",
-          "points": 0
+          "points": 0,
+          "uncountedPoints": 0
         },
         {
           "name": "João Pedro",
           "position": "FWD",
           "club": "CHE",
-          "points": 0
+          "points": 0,
+          "uncountedPoints": 1
         },
         {
           "name": "Shaw",
           "position": "DEF",
           "club": "MUN",
-          "points": 0
+          "points": 0,
+          "uncountedPoints": 4
         },
         {
           "name": "Davis",
           "position": "DEF",
           "club": "IPS",
-          "points": 0
+          "points": 0,
+          "uncountedPoints": 1
         }
       ],
+      "benchPoints": 6,
+      "benchCounted": false,
       "status": "settled",
-      "fetchedAt": "2026-11-19T05:57:18.914Z"
+      "fetchedAt": "2026-12-12T08:44:48.974Z"
     },
     {
       "gameweek": 4,
@@ -409,29 +419,35 @@
           "name": "Verbruggen",
           "position": "GK",
           "club": "BHA",
-          "points": 0
+          "points": 0,
+          "uncountedPoints": 8
         },
         {
           "name": "M.Sangaré",
           "position": "MID",
           "club": "BRE",
-          "points": 0
+          "points": 0,
+          "uncountedPoints": 4
         },
         {
           "name": "Justin",
           "position": "DEF",
           "club": "LEE",
-          "points": 0
+          "points": 0,
+          "uncountedPoints": 2
         },
         {
           "name": "van Ewijk",
           "position": "DEF",
           "club": "COV",
-          "points": 0
+          "points": 0,
+          "uncountedPoints": 0
         }
       ],
+      "benchPoints": 14,
+      "benchCounted": false,
       "status": "settled",
-      "fetchedAt": "2026-11-19T05:57:19.138Z"
+      "fetchedAt": "2026-12-12T08:44:49.216Z"
     },
     {
       "gameweek": 5,
@@ -516,29 +532,35 @@
           "name": "Lecomte",
           "position": "GK",
           "club": "FUL",
-          "points": 0
+          "points": 0,
+          "uncountedPoints": 0
         },
         {
           "name": "van Ewijk",
           "position": "DEF",
           "club": "COV",
-          "points": 0
+          "points": 0,
+          "uncountedPoints": 0
         },
         {
           "name": "O'Shea",
           "position": "DEF",
           "club": "IPS",
-          "points": 0
+          "points": 0,
+          "uncountedPoints": 2
         },
         {
           "name": "Slater",
           "position": "MID",
           "club": "HUL",
-          "points": 0
+          "points": 0,
+          "uncountedPoints": 2
         }
       ],
+      "benchPoints": 4,
+      "benchCounted": false,
       "status": "settled",
-      "fetchedAt": "2026-11-19T05:57:19.244Z"
+      "fetchedAt": "2026-12-12T08:44:49.481Z"
     },
     {
       "gameweek": 6,
@@ -623,29 +645,35 @@
           "name": "Lammens",
           "position": "GK",
           "club": "MUN",
-          "points": 0
+          "points": 0,
+          "uncountedPoints": 2
         },
         {
           "name": "Maguire",
           "position": "DEF",
           "club": "MUN",
-          "points": 0
+          "points": 0,
+          "uncountedPoints": 2
         },
         {
           "name": "M.Sangaré",
           "position": "MID",
           "club": "BRE",
-          "points": 0
+          "points": 0,
+          "uncountedPoints": 1
         },
         {
           "name": "van Ewijk",
           "position": "DEF",
           "club": "COV",
-          "points": 0
+          "points": 0,
+          "uncountedPoints": 6
         }
       ],
+      "benchPoints": 11,
+      "benchCounted": false,
       "status": "settled",
-      "fetchedAt": "2026-11-19T05:57:19.424Z"
+      "fetchedAt": "2026-12-12T08:44:50.159Z"
     },
     {
       "gameweek": 7,
@@ -730,29 +758,35 @@
           "name": "Bentley",
           "position": "GK",
           "club": "COV",
-          "points": 0
+          "points": 0,
+          "uncountedPoints": 0
         },
         {
           "name": "Egan",
           "position": "DEF",
           "club": "HUL",
-          "points": 0
+          "points": 0,
+          "uncountedPoints": 4
         },
         {
           "name": "Thomas",
           "position": "DEF",
           "club": "COV",
-          "points": 0
+          "points": 0,
+          "uncountedPoints": 3
         },
         {
           "name": "Gibbs-White",
           "position": "MID",
           "club": "NFO",
-          "points": 0
+          "points": 0,
+          "uncountedPoints": 0
         }
       ],
+      "benchPoints": 7,
+      "benchCounted": false,
       "status": "settled",
-      "fetchedAt": "2026-11-19T05:57:19.538Z"
+      "fetchedAt": "2026-12-12T08:44:51.001Z"
     },
     {
       "gameweek": 8,
@@ -837,29 +871,35 @@
           "name": "Verbruggen",
           "position": "GK",
           "club": "BHA",
-          "points": 0
+          "points": 0,
+          "uncountedPoints": 2
         },
         {
           "name": "João Pedro",
           "position": "FWD",
           "club": "CHE",
-          "points": 0
+          "points": 0,
+          "uncountedPoints": 0
         },
         {
           "name": "Hato",
           "position": "DEF",
           "club": "CHE",
-          "points": 0
+          "points": 0,
+          "uncountedPoints": 6
         },
         {
           "name": "Kayode",
           "position": "DEF",
           "club": "BRE",
-          "points": 0
+          "points": 0,
+          "uncountedPoints": 4
         }
       ],
+      "benchPoints": 12,
+      "benchCounted": false,
       "status": "settled",
-      "fetchedAt": "2026-11-19T05:57:20.574Z"
+      "fetchedAt": "2026-12-12T08:44:51.417Z"
     },
     {
       "gameweek": 9,
@@ -944,29 +984,35 @@
           "name": "Kelleher",
           "position": "GK",
           "club": "BRE",
-          "points": 0
+          "points": 0,
+          "uncountedPoints": 7
         },
         {
           "name": "Belloumi",
           "position": "MID",
           "club": "HUL",
-          "points": 0
+          "points": 0,
+          "uncountedPoints": 5
         },
         {
           "name": "Hill",
           "position": "DEF",
           "club": "BOU",
-          "points": 0
+          "points": 0,
+          "uncountedPoints": 6
         },
         {
           "name": "Egan",
           "position": "DEF",
           "club": "HUL",
-          "points": 0
+          "points": 0,
+          "uncountedPoints": 1
         }
       ],
+      "benchPoints": 19,
+      "benchCounted": false,
       "status": "settled",
-      "fetchedAt": "2026-11-19T05:57:20.861Z"
+      "fetchedAt": "2026-12-12T08:44:51.889Z"
     },
     {
       "gameweek": 10,
@@ -1072,8 +1118,10 @@
           "points": 12
         }
       ],
+      "benchPoints": 0,
+      "benchCounted": true,
       "status": "settled",
-      "fetchedAt": "2026-11-19T05:57:21.323Z"
+      "fetchedAt": "2026-12-12T08:44:52.632Z"
     },
     {
       "gameweek": 11,
@@ -1179,8 +1227,10 @@
           "points": 6
         }
       ],
+      "benchPoints": 0,
+      "benchCounted": true,
       "status": "settled",
-      "fetchedAt": "2026-11-26T07:19:51.493Z"
+      "fetchedAt": "2026-12-12T08:44:53.184Z"
     },
     {
       "gameweek": 12,
@@ -1286,8 +1336,10 @@
           "points": 0
         }
       ],
+      "benchPoints": 0,
+      "benchCounted": true,
       "status": "settled",
-      "fetchedAt": "2026-12-12T08:21:46.454Z"
+      "fetchedAt": "2026-12-12T08:44:54.610Z"
     },
     {
       "gameweek": 13,
@@ -1372,29 +1424,35 @@
           "name": "Verbruggen",
           "position": "GK",
           "club": "BHA",
-          "points": 0
+          "points": 0,
+          "uncountedPoints": 10
         },
         {
           "name": "Konsa",
           "position": "DEF",
           "club": "ARS",
-          "points": 0
+          "points": 0,
+          "uncountedPoints": 0
         },
         {
           "name": "Groß",
           "position": "MID",
           "club": "BHA",
-          "points": 0
+          "points": 0,
+          "uncountedPoints": 3
         },
         {
           "name": "Muharemović",
           "position": "DEF",
           "club": "LEE",
-          "points": 0
+          "points": 0,
+          "uncountedPoints": 1
         }
       ],
+      "benchPoints": 14,
+      "benchCounted": false,
       "status": "settled",
-      "fetchedAt": "2026-12-12T08:21:47.238Z"
+      "fetchedAt": "2026-12-12T08:44:55.040Z"
     },
     {
       "gameweek": 14,
@@ -1479,29 +1537,35 @@
           "name": "Dubravka",
           "position": "GK",
           "club": "TOT",
-          "points": 0
+          "points": 0,
+          "uncountedPoints": 0
         },
         {
           "name": "Mendy",
           "position": "DEF",
           "club": "HUL",
-          "points": 0
+          "points": 0,
+          "uncountedPoints": 8
         },
         {
           "name": "Calafiori",
           "position": "DEF",
           "club": "ARS",
-          "points": 0
+          "points": 0,
+          "uncountedPoints": 2
         },
         {
           "name": "M.Sangaré",
           "position": "MID",
           "club": "BRE",
-          "points": 0
+          "points": 0,
+          "uncountedPoints": 2
         }
       ],
+      "benchPoints": 12,
+      "benchCounted": false,
       "status": "settled",
-      "fetchedAt": "2026-12-12T08:38:24.234Z"
+      "fetchedAt": "2026-12-12T08:44:55.403Z"
     }
   ]
 }
