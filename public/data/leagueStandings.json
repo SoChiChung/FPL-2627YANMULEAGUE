@@ -1,6 +1,6 @@
 {
   "source": "FPL API leagues-classic/12968/standings",
-  "updatedAt": "2026-12-07T16:17:29.543Z",
+  "updatedAt": "2026-12-12T04:08:30.020Z",
   "_note": "单轮成绩（event_total_net）= FPL 毛分（event_total）+ 当轮转会扣分（event_transfers_cost）。联赛口径，2026-11-19 定。",
   "_gameweek": 14,
   "league": {
@@ -3179,7 +3179,7 @@
       "event_transfers_cost": 0
     },
     {
-      "club_badge_src": null,
+      "club_badge_src": "https://fantasy.premierleague.com/gcs/plfpl-production-adobe-approved/plfpl-production/945246/e07a60c5-745b-49b6-9a4a-9deb2db74046.png",
       "entry": 945246,
       "entry_name": "Blue Panda",
       "event_total": 48,
