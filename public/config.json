@@ -237,6 +237,20 @@
       "wechatName": "I'm loving it",
       "avatarBaseName": "GW11",
       "awardImageBaseName": "GW11"
+    },
+    {
+      "gameweek": 12,
+      "fplId": "10207",
+      "wechatName": "SuperbLuka",
+      "avatarBaseName": "GW12",
+      "awardImageBaseName": "GW12"
+    },
+    {
+      "gameweek": 13,
+      "fplId": "29882",
+      "wechatName": "Tissier",
+      "avatarBaseName": "GW13",
+      "awardImageBaseName": "GW13"
     }
   ],
   "picks3WeeklyWinners": [
@@ -261,7 +275,7 @@
   ],
   "picks3PrizePool": {
     "basePrizePerWeek": 5,
-    "currentGameweek": 11
+    "currentGameweek": 13
   },
   "predictionLeaderboard": {
     "totalPrizePool": 190,

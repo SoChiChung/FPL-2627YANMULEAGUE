@@ -1,7 +1,7 @@
 {
   "_generatedBy": "scripts/build-fpl-cache.js",
   "_mode": "real",
-  "_generatedAt": "2026-11-26T07:19:51.502Z",
+  "_generatedAt": "2026-12-12T08:21:47.239Z",
   "_note": "本文件为构建产物，由脚本生成后随仓库提交，前端只读；不要手工编辑。逐轮结算状态见各 squad 的 status 字段。全部数据均来自 FPL 官方 API，无任何 Mock 兜底。",
   "_failures": [],
   "squads": [
@@ -1181,6 +1181,220 @@
       ],
       "status": "settled",
       "fetchedAt": "2026-11-26T07:19:51.493Z"
+    },
+    {
+      "gameweek": 12,
+      "fplId": "10207",
+      "totalPoints": 80,
+      "grossPoints": 80,
+      "transferCost": 0,
+      "captain": "N.Jackson",
+      "viceCaptain": "Isak",
+      "players": [
+        {
+          "name": "Raya",
+          "position": "GK",
+          "club": "ARS",
+          "points": 2
+        },
+        {
+          "name": "Calafiori",
+          "position": "DEF",
+          "club": "ARS",
+          "points": 0
+        },
+        {
+          "name": "De Cuyper",
+          "position": "DEF",
+          "club": "BHA",
+          "points": 2
+        },
+        {
+          "name": "Kayode",
+          "position": "DEF",
+          "club": "BRE",
+          "points": 9
+        },
+        {
+          "name": "Van Hecke",
+          "position": "DEF",
+          "club": "TOT",
+          "points": 7
+        },
+        {
+          "name": "Schade",
+          "position": "MID",
+          "club": "BRE",
+          "points": 6
+        },
+        {
+          "name": "Rogers",
+          "position": "MID",
+          "club": "CHE",
+          "points": 2
+        },
+        {
+          "name": "Groß",
+          "position": "MID",
+          "club": "BHA",
+          "points": 2
+        },
+        {
+          "name": "N.Jackson",
+          "position": "FWD",
+          "club": "AVL",
+          "points": 4,
+          "isCaptain": true
+        },
+        {
+          "name": "Isak",
+          "position": "FWD",
+          "club": "LIV",
+          "points": 2,
+          "isViceCaptain": true
+        },
+        {
+          "name": "Haaland",
+          "position": "FWD",
+          "club": "MCI",
+          "points": 9
+        }
+      ],
+      "bench": [
+        {
+          "name": "Kinsky",
+          "position": "GK",
+          "club": "TOT",
+          "points": 6
+        },
+        {
+          "name": "Maddison",
+          "position": "MID",
+          "club": "TOT",
+          "points": 16
+        },
+        {
+          "name": "Gibbs-White",
+          "position": "MID",
+          "club": "NFO",
+          "points": 13
+        },
+        {
+          "name": "Egan",
+          "position": "DEF",
+          "club": "HUL",
+          "points": 0
+        }
+      ],
+      "status": "settled",
+      "fetchedAt": "2026-12-12T08:21:46.454Z"
+    },
+    {
+      "gameweek": 13,
+      "fplId": "29882",
+      "totalPoints": 70,
+      "grossPoints": 70,
+      "transferCost": 0,
+      "captain": "Haaland",
+      "viceCaptain": "Wirtz",
+      "players": [
+        {
+          "name": "Raya",
+          "position": "GK",
+          "club": "ARS",
+          "points": 2
+        },
+        {
+          "name": "Jacquet",
+          "position": "DEF",
+          "club": "LIV",
+          "points": 4
+        },
+        {
+          "name": "De Cuyper",
+          "position": "DEF",
+          "club": "BHA",
+          "points": 5
+        },
+        {
+          "name": "Van Hecke",
+          "position": "DEF",
+          "club": "TOT",
+          "points": 0
+        },
+        {
+          "name": "Rogers",
+          "position": "MID",
+          "club": "CHE",
+          "points": 2
+        },
+        {
+          "name": "Wirtz",
+          "position": "MID",
+          "club": "LIV",
+          "points": 10,
+          "isViceCaptain": true
+        },
+        {
+          "name": "Barnes",
+          "position": "MID",
+          "club": "NEW",
+          "points": 15
+        },
+        {
+          "name": "Tavernier",
+          "position": "MID",
+          "club": "BOU",
+          "points": 1
+        },
+        {
+          "name": "Barry",
+          "position": "FWD",
+          "club": "EVE",
+          "points": 5
+        },
+        {
+          "name": "Evanilson",
+          "position": "FWD",
+          "club": "BOU",
+          "points": 2
+        },
+        {
+          "name": "Haaland",
+          "position": "FWD",
+          "club": "MCI",
+          "points": 24,
+          "isCaptain": true
+        }
+      ],
+      "bench": [
+        {
+          "name": "Verbruggen",
+          "position": "GK",
+          "club": "BHA",
+          "points": 0
+        },
+        {
+          "name": "Konsa",
+          "position": "DEF",
+          "club": "ARS",
+          "points": 0
+        },
+        {
+          "name": "Groß",
+          "position": "MID",
+          "club": "BHA",
+          "points": 0
+        },
+        {
+          "name": "Muharemović",
+          "position": "DEF",
+          "club": "LEE",
+          "points": 0
+        }
+      ],
+      "status": "settled",
+      "fetchedAt": "2026-12-12T08:21:47.238Z"
     }
   ]
 }
