@@ -1,57 +1,67 @@
 /* ============================================================
- * theme.css — 深藏青 × 奶黄 × 蓝紫 报纸主题（Open Design 出品）
- * 底色：#162442 深藏青（呼应「18岁的蓝」）
- * 主文字：#f2d57f 奶黄
- * 强调：#52689a 蓝紫
- * 字体文件放 src/styles/fonts/（本目录相对路径引用），
- * 未放置时自动降级到本地楷体 / 系统字体，不影响显示。
+ * theme.css — 深海宝石蓝极简高级主题
+ * 2627 烟幕二群联赛 · 18岁的蓝在sunny时刻
  * ============================================================ */
 
-@font-face {
-  font-family: "江西拙楷";
-  src: local("江西拙楷"), local("JiangXiZhuoKai"),
-       url("fonts/江西拙楷.ttf") format("truetype"),
-       url("fonts/JiangXiZhuoKai.ttf") format("truetype");
-}
-
-@font-face {
-  font-family: "刻石录颜体";
-  src: local("刻石录颜体"), local("KeShiLuYanTi"),
-       url("fonts/刻石录颜体.ttf") format("truetype"),
-       url("fonts/KeShiLuYanTi.ttf") format("truetype");
-}
-
 :root {
-  /* 底色：深藏青系 */
-  --paper: #162442;          /* 页面底色 */
-  --paper-2: #1d2c56;        /* 卡片面 */
-  --paper-3: #263a6e;        /* 更高一档 / hover */
+  /* 背景与分层表面（深邃宝石蓝系） */
+  --bg-canvas: #050b18;
+  --bg-elevated: #0a1529;
+  --surface-1: rgba(12, 25, 50, 0.78);
+  --surface-2: rgba(18, 36, 72, 0.62);
+  --surface-3: rgba(26, 52, 102, 0.68);
+  --surface-solid: #0c1932;
 
-  /* 墨色：奶黄 + 蓝紫 */
-  --ink: #f2d57f;            /* 主文字：奶黄 */
-  --ink-2: #52689a;          /* 强调：蓝紫 */
-  --ink-3: #9db1d9;          /* 次级文字：亮蓝紫（深底可读）*/
-  --ink-4: #6e80ad;          /* 弱化文字 */
+  /* 主色：皇家蓝 / 钴蓝 / 冰蓝 */
+  --blue-primary: #3b82f6;
+  --blue-bright: #60a5fa;
+  --blue-ice: #bfdbfe;
+  --blue-deep: #1d4ed8;
+  --blue-soft: rgba(59, 130, 246, 0.14);
+  --blue-glow: rgba(59, 130, 246, 0.28);
 
-  /* 线：奶黄 */
-  --line: rgba(242, 213, 127, 0.20);
-  --line-strong: #f2d57f;
+  /* 文字层级（高对比冰白与冷灰蓝） */
+  --text-1: #f8fafc;
+  --text-2: #cbd5e1;
+  --text-3: #7e95ba;
+  --text-4: #566e96;
 
-  /* 高亮块：深藏青 */
-  --accent: #162442;
-  --accent-deep: #0d1830;
+  /* 极细描边 */
+  --border: rgba(147, 197, 253, 0.12);
+  --border-hover: rgba(147, 197, 253, 0.26);
+  --border-active: rgba(96, 165, 250, 0.55);
 
-  /* 状态 */
-  --ok: #3d7a5a;
-  --warn: #b4512d;
+  /* 语义色（克制协调） */
+  --gold: #e6c275;
+  --gold-soft: rgba(230, 194, 117, 0.14);
+  --silver: #cbd5e1;
+  --bronze: #d49a6a;
+  --emerald: #34d399;
+  --emerald-soft: rgba(52, 211, 153, 0.14);
+  --amber: #fbbf24;
+  --amber-soft: rgba(251, 191, 36, 0.14);
+  --rose: #fb7185;
+  --rose-soft: rgba(251, 113, 133, 0.14);
 
-  --radius: 10px;
-  --radius-sm: 6px;
-  --shadow-card: 3px 3px 0 rgba(242, 213, 127, 0.12);
+  /* 圆角与阴影 */
+  --radius-lg: 16px;
+  --radius-md: 12px;
+  --radius-sm: 8px;
+  --radius-pill: 999px;
 
-  --font-kai: "江西拙楷", "JiangXiZhuoKai", "ZhuoKai", "STKaiti", "KaiTi", serif;
-  --font-yan: "刻石录颜体", "KeShiLuYanTi", "YanTi", "STKaiti", "KaiTi", serif;
-  --font-body: "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  --shadow-card:
+    0 12px 32px -12px rgba(2, 6, 18, 0.72),
+    inset 0 1px 0 rgba(191, 219, 254, 0.08);
+  --shadow-elevated:
+    0 18px 40px -14px rgba(2, 6, 18, 0.85),
+    0 0 0 1px rgba(96, 165, 250, 0.22);
 
-  --avatar-size: 48px;
+  /* 字体 */
+  --font-sans: "Inter", "PingFang SC", "Noto Sans SC", "Hiragino Sans GB", "Microsoft YaHei", system-ui, -apple-system, sans-serif;
+  --font-mono: ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, monospace;
+
+  /* 尺寸与动效 */
+  --avatar-size: 40px;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --header-offset: 124px;
 }

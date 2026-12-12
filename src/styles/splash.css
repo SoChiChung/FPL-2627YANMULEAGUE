@@ -1,0 +1,246 @@
+/* ============================================================
+ * splash.css — 开屏加载动画（主题：2627烟幕二群联赛）
+ * ============================================================ */
+
+.splash-screen {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: radial-gradient(circle at 50% 42%, #0c1d3e 0%, #050b18 68%, #030711 100%);
+  overflow: hidden;
+  transition:
+    opacity 0.65s var(--ease-out),
+    transform 0.65s var(--ease-out),
+    visibility 0.65s;
+}
+
+.splash-screen.is-hidden {
+  opacity: 0;
+  transform: scale(1.025);
+  visibility: hidden;
+  pointer-events: none;
+}
+
+/* 中心呼吸蓝光 */
+.splash-aura {
+  position: absolute;
+  width: min(560px, 92vw);
+  height: min(560px, 92vw);
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(59, 130, 246, 0.24) 0%,
+    rgba(37, 99, 235, 0.08) 42%,
+    transparent 70%
+  );
+  filter: blur(22px);
+  animation: splashAuraPulse 2.4s ease-in-out infinite alternate;
+}
+
+/* 极淡几何网格线 */
+.splash-grid {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(147, 197, 253, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(147, 197, 253, 0.04) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: radial-gradient(circle at 50% 50%, #000 18%, transparent 72%);
+  -webkit-mask-image: radial-gradient(circle at 50% 50%, #000 18%, transparent 72%);
+}
+
+.splash-content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  max-width: 100%;
+}
+
+/* 徽标 + 旋转蓝环 */
+.splash-emblem {
+  position: relative;
+  width: 112px;
+  height: 112px;
+  margin-bottom: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transform: scale(0.86);
+  animation: splashEmblemIn 0.72s var(--ease-out) 0.08s forwards;
+}
+
+.splash-ring {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.splash-ring-track {
+  stroke: rgba(147, 197, 253, 0.18);
+}
+
+.splash-ring-arc {
+  stroke: var(--blue-bright);
+  stroke-dasharray: 116 220;
+  transform-origin: 56px 56px;
+  filter: drop-shadow(0 0 10px rgba(96, 165, 250, 0.72));
+  animation: splashSpin 2.2s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite;
+}
+
+.splash-logo-wrap {
+  width: 84px;
+  height: 84px;
+  border-radius: 50%;
+  overflow: hidden;
+  background: #ffffff;
+  padding: 5px;
+  border: 1.5px solid rgba(191, 219, 254, 0.5);
+  box-shadow:
+    0 10px 28px rgba(3, 7, 18, 0.65),
+    0 0 24px rgba(59, 130, 246, 0.35);
+}
+
+.splash-logo {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 50%;
+}
+
+.splash-kicker {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.24em;
+  color: var(--blue-bright);
+  text-transform: uppercase;
+  margin-bottom: 10px;
+  opacity: 0;
+  transform: translateY(10px);
+  animation: splashFadeUp 0.65s var(--ease-out) 0.24s forwards;
+}
+
+.splash-title {
+  font-size: clamp(26px, 5.4vw, 40px);
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  line-height: 1.25;
+  background: linear-gradient(
+    110deg,
+    #dbeafe 0%,
+    #ffffff 36%,
+    #93c5fd 52%,
+    #ffffff 68%,
+    #bfdbfe 100%
+  );
+  background-size: 220% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  opacity: 0;
+  transform: translateY(14px);
+  animation:
+    splashFadeUp 0.72s var(--ease-out) 0.34s forwards,
+    splashShimmer 2.4s ease-in-out 0.7s infinite;
+}
+
+.splash-subtitle {
+  margin-top: 8px;
+  font-size: clamp(13px, 2.4vw, 15px);
+  font-weight: 400;
+  letter-spacing: 0.18em;
+  color: var(--text-3);
+  opacity: 0;
+  transform: translateY(10px);
+  animation: splashFadeUp 0.65s var(--ease-out) 0.48s forwards;
+}
+
+.splash-progress {
+  position: relative;
+  width: min(220px, 60vw);
+  height: 2px;
+  margin-top: 28px;
+  border-radius: 999px;
+  background: rgba(147, 197, 253, 0.14);
+  overflow: hidden;
+  opacity: 0;
+  animation: splashFadeIn 0.4s ease 0.42s forwards;
+}
+
+.splash-progress-bar {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: linear-gradient(90deg, rgba(59, 130, 246, 0.2), #60a5fa 65%, #e0f2fe 100%);
+  transform-origin: left center;
+  transform: scaleX(0);
+  animation: splashProgress 1.35s var(--ease-out) 0.32s forwards;
+}
+
+@keyframes splashAuraPulse {
+  from { transform: scale(0.94); opacity: 0.72; }
+  to { transform: scale(1.06); opacity: 1; }
+}
+
+@keyframes splashEmblemIn {
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes splashSpin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+@keyframes splashDraw {
+  to { stroke-dashoffset: 0; }
+}
+
+@keyframes splashFadeUp {
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes splashFadeIn {
+  to { opacity: 1; }
+}
+
+@keyframes splashShimmer {
+  0% { background-position: 100% 0; }
+  100% { background-position: -100% 0; }
+}
+
+@keyframes splashProgress {
+  0% { transform: scaleX(0); }
+  65% { transform: scaleX(0.84); }
+  100% { transform: scaleX(1); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .splash-aura,
+  .splash-ring-arc,
+  .splash-title {
+    animation: none;
+  }
+
+  .splash-emblem,
+  .splash-shield,
+  .splash-monogram,
+  .splash-kicker,
+  .splash-title,
+  .splash-subtitle,
+  .splash-progress,
+  .splash-progress-bar {
+    opacity: 1;
+    transform: none;
+    stroke-dashoffset: 0;
+    animation: none;
+  }
+}

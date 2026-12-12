@@ -1,9 +1,17 @@
 /* ============================================================
- * base.css — 重置与基础排版
+ * base.css — 基础重置、排版与深蓝氛围底景
  * ============================================================ */
 
-* {
+*,
+*::before,
+*::after {
   box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+  background-color: var(--bg-canvas);
 }
 
 body {
@@ -11,42 +19,34 @@ body {
   margin: 0;
   min-height: 100vh;
   overflow-x: hidden;
-  font-family: var(--font-body);
-  font-size: 15px;
-  line-height: 1.65;
-  color: var(--ink);
-  background:
-    radial-gradient(620px 460px at 50% 20%, rgba(242, 213, 127, 0.15), transparent 68%),
-    radial-gradient(900px 420px at 88% -6%, rgba(123, 146, 201, 0.16), transparent 60%),
-    radial-gradient(700px 380px at -8% 108%, rgba(242, 213, 127, 0.09), transparent 55%),
-    var(--paper);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--text-1);
+  background-color: var(--bg-canvas);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
-body::before,
-body::after {
-  content: "";
+body.is-splashing {
+  overflow: hidden;
+}
+
+/* 克制的深蓝径向光晕背景 */
+.ambient-bg {
   position: fixed;
   inset: 0;
+  z-index: 0;
   pointer-events: none;
-}
-
-body::before {
-  z-index: 0;
-  background-image: radial-gradient(circle, rgba(242, 213, 127, 0.26) 0 1.2px, transparent 1.3px);
-  background-size: 9px 9px;
-  opacity: 0.78;
-  mask-image: linear-gradient(to bottom, #000 0%, rgba(0, 0, 0, 0.7) 18%, transparent 74%);
-}
-
-body::after {
-  z-index: 0;
   background:
-    radial-gradient(circle at 50% 36%, rgba(242, 213, 127, 0.13), transparent 32%),
-    radial-gradient(circle at 50% 62%, rgba(82, 104, 154, 0.16), transparent 48%);
-  mix-blend-mode: screen;
+    radial-gradient(920px 520px at 18% -10%, rgba(37, 99, 235, 0.22), transparent 62%),
+    radial-gradient(760px 460px at 88% 4%, rgba(14, 165, 233, 0.12), transparent 60%),
+    radial-gradient(640px 420px at 50% 108%, rgba(29, 78, 216, 0.14), transparent 65%),
+    linear-gradient(180deg, #071124 0%, #050b18 48%, #040914 100%);
 }
 
 .site-header,
+.wr-wrap,
 .layout,
 .site-footer {
   position: relative;
@@ -58,18 +58,57 @@ img {
   max-width: 100%;
 }
 
+a {
+  color: var(--blue-bright);
+  text-decoration: none;
+}
+
 button {
   font-family: inherit;
   color: inherit;
 }
 
+code {
+  font-family: var(--font-mono);
+  font-size: 0.9em;
+  padding: 2px 6px;
+  border-radius: 5px;
+  background: rgba(59, 130, 246, 0.14);
+  color: var(--blue-ice);
+}
+
 button:focus-visible,
 a:focus-visible {
-  outline: 2px solid var(--ink-2);
+  outline: 2px solid var(--blue-bright);
   outline-offset: 2px;
 }
 
 ::selection {
-  background: var(--ink);
-  color: var(--accent);
+  background: rgba(59, 130, 246, 0.35);
+  color: #ffffff;
+}
+
+/* 优雅的细滚动条 */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(147, 197, 253, 0.18);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(147, 197, 253, 0.34);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
 }

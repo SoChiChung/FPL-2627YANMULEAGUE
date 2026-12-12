@@ -20,6 +20,7 @@ on:
       - 'scripts/build-fpl-cache.js'
       - 'scripts/build-league-standings.js'
       - 'scripts/build-manager-stats.js'
+      - 'scripts/build-weekly-report.js'
   schedule:
     # 每 5 分钟兜底。注意 GitHub 定时任务在高峰期可能明显延迟，
     # 所以配置变更一律走 push 触发，不依赖定时的准时性。
@@ -56,12 +57,22 @@ jobs:
       - name: 生成队长与转会统计缓存（真实 FPL API）
         run: node scripts/build-manager-stats.js
 
+      # 每轮 DDL 后仅在进入新轮次时调用一次大模型生成太宰治风格数据周报；
+      # 同轮次已生成则直接跳过，零重复调用。
+      - name: 生成每轮 AI 数据周报（每轮仅调用一次）
+        env:
+          DS_KEY: ${{ secrets.DS_KEY }}
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_BASE_URL: ${{ secrets.LLM_BASE_URL }}
+          LLM_MODEL: ${{ secrets.LLM_MODEL }}
+        run: node scripts/build-weekly-report.js
+
       - name: 有变更时提交（[skip ci] 防止循环触发）
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if ! git diff --quiet public/data/cachedSquads.json public/data/leagueStandings.json public/data/managerStats.json .cache/picks .cache/transfers; then
-            git add public/data/cachedSquads.json public/data/leagueStandings.json public/data/managerStats.json .cache/picks .cache/transfers
+          if ! git diff --quiet public/data/cachedSquads.json public/data/leagueStandings.json public/data/managerStats.json public/data/weeklyReport.json .cache/picks .cache/transfers; then
+            git add public/data/cachedSquads.json public/data/leagueStandings.json public/data/managerStats.json public/data/weeklyReport.json .cache/picks .cache/transfers
             git commit -m "[skip ci] 更新 FPL 静态缓存"
             git push
           else

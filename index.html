@@ -2,39 +2,60 @@
 <html lang="zh-CN">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>18岁的蓝在sunny时刻——26/27烟幕二群联赛</title>
-  <!-- 使用标准 stylesheet 加载，兼容 GitHub Pages 直接发布源码根目录的情况 -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#060d1b" />
+  <link rel="icon" type="image/jpeg" href="./assets/logo.jpg" />
+  <link rel="apple-touch-icon" href="./assets/logo.jpg" />
+  <title>2627烟幕二群联赛 · 18岁的蓝在sunny时刻</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <!-- 使用标准 stylesheet 加载，兼容 Vite 构建与静态目录预览 -->
   <link rel="stylesheet" href="./src/styles/theme.css" />
   <link rel="stylesheet" href="./src/styles/base.css" />
+  <link rel="stylesheet" href="./src/styles/splash.css" />
   <link rel="stylesheet" href="./src/styles/layout.css" />
   <link rel="stylesheet" href="./src/styles/components.css" />
 </head>
-<body>
-  <div class="print-frame" aria-hidden="true">
-    <span class="corner-mark corner-mark-tl"></span>
-    <span class="corner-mark corner-mark-tr"></span>
-    <span class="corner-mark corner-mark-bl"></span>
-    <span class="corner-mark corner-mark-br"></span>
+<body class="is-splashing">
+  <!-- ==================== 开屏加载动画：2627 烟幕二群联赛 ==================== -->
+  <div class="splash-screen" id="splashScreen" role="status" aria-live="polite" aria-label="2627烟幕二群联赛加载中">
+    <div class="splash-aura" aria-hidden="true"></div>
+    <div class="splash-grid" aria-hidden="true"></div>
+    <div class="splash-content">
+      <div class="splash-emblem">
+        <svg class="splash-ring" viewBox="0 0 112 112" fill="none" aria-hidden="true">
+          <circle class="splash-ring-track" cx="56" cy="56" r="52" stroke-width="1.2" />
+          <circle class="splash-ring-arc" cx="56" cy="56" r="52" stroke-width="2" stroke-linecap="round" />
+        </svg>
+        <div class="splash-logo-wrap">
+          <img class="splash-logo" src="./assets/logo.jpg" alt="2627 烟幕二群联赛 Logo" />
+        </div>
+      </div>
+      <div class="splash-kicker">2026 / 27 SEASON · FPL PRIVATE LEAGUE</div>
+      <div class="splash-title">2627 烟幕二群联赛</div>
+      <div class="splash-subtitle">18岁的蓝在sunny时刻</div>
+      <div class="splash-progress" aria-hidden="true">
+        <div class="splash-progress-bar"></div>
+      </div>
+    </div>
   </div>
-  <div class="page-watermark" aria-hidden="true">烟幕</div>
-  <div class="side-title side-title-left" aria-hidden="true">煙幕二群聯賽</div>
-  <div class="side-title side-title-right" aria-hidden="true">🔅18岁的蓝在sunny时刻 ·</div>
-  <div class="diamond-field" aria-hidden="true">
-    <span class="diamond diamond-a">◆</span>
-    <span class="diamond diamond-b">◆</span>
-    <span class="diamond diamond-c">◆</span>
-    <span class="diamond diamond-d">◆</span>
-    <span class="diamond diamond-e">◆</span>
-    <span class="diamond diamond-f">◆</span>
-  </div>
+
+  <!-- 背景氛围光层（克制深海蓝） -->
+  <div class="ambient-bg" aria-hidden="true"></div>
 
   <!-- ==================== 顶部 Header：联赛信息 + 当前 GW 倒计时 ==================== -->
   <header class="site-header">
     <div class="container header-inner">
       <div class="brand">
-        <h1 class="brand-name" id="leagueName">加载中…</h1>
-        <span class="brand-season" id="leagueSeason"></span>
+        <img class="brand-logo" src="./assets/logo.jpg" alt="2627 烟幕二群联赛 Logo" />
+        <div class="brand-text">
+          <div class="brand-meta">
+            <span class="brand-dot" aria-hidden="true"></span>
+            <span class="brand-season" id="leagueSeason">2026/27 赛季</span>
+          </div>
+          <h1 class="brand-name" id="leagueName">2627 烟幕二群联赛</h1>
+        </div>
       </div>
 
       <!-- 当前轮次 / 状态 / 倒计时（src/components/Header.js 渲染） -->
@@ -49,22 +70,45 @@
         </div>
       </div>
     </div>
+
+    <!-- 快捷锚点导航（桌面与移动端均支持一键直达各板块） -->
+    <nav class="section-nav" aria-label="页面板块导航">
+      <div class="container section-nav-inner" id="sectionNav">
+        <a class="nav-pill is-active" href="#sec-stats">选人统计</a>
+        <a class="nav-pill" href="#sec-classic">周最佳</a>
+        <a class="nav-pill" href="#sec-picks3">Picks 3</a>
+        <a class="nav-pill" href="#sec-leaderboard">竞猜榜</a>
+        <a class="nav-pill" href="#sec-standings">联赛排名</a>
+        <a class="nav-pill" href="#sec-rules">联赛规则</a>
+      </div>
+    </nav>
   </header>
 
-  <!-- ==================== 主内容区：桌面双栏 / 移动端单列 ==================== -->
+  <!-- ==================== 每轮 AI 数据周报（位于导航栏与选人统计之间） ==================== -->
+  <div class="container wr-wrap" id="weeklyReportView" hidden></div>
+
+  <!-- ==================== 主内容区：桌面双栏 / 平板与移动端单列 ==================== -->
   <main class="container layout">
 
     <!-- ---- 主栏：选人统计 → Classic Weekly Winner 手风琴 ---- -->
     <div class="column column-main">
-      <!-- 每轮选人统计（队长 / 转入 / 转出，src/components/ManagerStats.js 渲染） -->
-      <div id="managerStatsView">
-        <div class="loading">统计加载中…</div>
+      <!-- 每轮选人统计（队长 / 转入 / 转出 / 持有率，src/components/ManagerStats.js 渲染） -->
+      <div id="sec-stats" class="scroll-section">
+        <div id="managerStatsView">
+          <div class="card"><div class="loading">统计加载中…</div></div>
+        </div>
       </div>
 
-      <section class="card" aria-labelledby="classicTitle">
-        <div class="card-header">
-          <h2 class="card-title" id="classicTitle">Classic Weekly Winner</h2>
-          <span class="card-hint">每轮周最佳 · 点击展开阵容与颁奖图</span>
+      <section class="card scroll-section" id="sec-classic" aria-labelledby="classicTitle">
+        <div class="card-header cw-card-header">
+          <div class="card-header-main">
+            <h2 class="card-title" id="classicTitle">Classic Weekly Winner</h2>
+            <span class="card-hint">每轮周最佳 · 点击展开阵容与颁奖图</span>
+          </div>
+          <div class="cw-filter" role="group" aria-label="周最佳筛选">
+            <button type="button" class="filter-pill is-active" data-cw-filter="all">全部 38 轮</button>
+            <button type="button" class="filter-pill" data-cw-filter="published">仅看已公布</button>
+          </div>
         </div>
         <!-- 38 行手风琴列表（src/components/ClassicWinnerList.js 渲染） -->
         <div class="cw-list" id="classicWinnerList">
@@ -76,14 +120,19 @@
     <!-- ---- 侧栏：Picks 3 → 竞猜排行榜 → 联赛排名 → 联赛规则 ---- -->
     <div class="column column-side">
       <!-- Picks 3 Weekly Winner（src/components/Picks3Module.js 渲染） -->
-      <div id="picks3View">
-        <div class="loading">加载中…</div>
+      <div id="sec-picks3" class="scroll-section">
+        <div id="picks3View">
+          <div class="card"><div class="loading">加载中…</div></div>
+        </div>
       </div>
 
       <!-- 竞猜排行榜（src/components/PredictionLeaderboard.js 渲染） -->
-      <section class="card" aria-labelledby="lbTitle">
+      <section class="card scroll-section" id="sec-leaderboard" aria-labelledby="lbTitle">
         <div class="card-header">
-          <h2 class="card-title" id="lbTitle">竞猜排行榜</h2>
+          <div class="card-header-main">
+            <h2 class="card-title" id="lbTitle">竞猜排行榜</h2>
+            <span class="card-hint">Picks 3 累计获奖总榜</span>
+          </div>
           <div class="prize-pool">
             <span class="prize-pool-label">累计奖池</span>
             <span class="prize-pool-amount" id="prizePoolAmount">¥0</span>
@@ -95,21 +144,26 @@
       </section>
 
       <!-- FPL Classic 联赛分数排名（src/components/LeagueStandings.js 渲染） -->
-      <div id="leagueStandingsView">
-        <div class="loading">联赛排名加载中…</div>
+      <div id="sec-standings" class="scroll-section">
+        <div id="leagueStandingsView">
+          <div class="card"><div class="loading">联赛排名加载中…</div></div>
+        </div>
       </div>
 
-      <!-- 联赛规则（src/components/LeagueRules.js 渲染，右侧列末尾） -->
-      <div id="leagueRulesView">
-        <div class="loading">加载中…</div>
+      <!-- 联赛规则（src/components/LeagueRules.js 渲染） -->
+      <div id="sec-rules" class="scroll-section">
+        <div id="leagueRulesView">
+          <div class="card"><div class="loading">加载中…</div></div>
+        </div>
       </div>
     </div>
   </main>
 
   <!-- ==================== 页脚 ==================== -->
   <footer class="site-footer">
-    <div class="container">
-      <p id="footerNote">请关注公众号：FPL平超联赛</p>
+    <div class="container footer-inner">
+      <p class="footer-brand">2627 烟幕二群联赛 · 18岁的蓝在sunny时刻</p>
+      <p class="footer-note" id="footerNote">请关注公众号：FPL平超联赛</p>
     </div>
   </footer>
 

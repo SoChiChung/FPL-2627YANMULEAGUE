@@ -1,101 +1,273 @@
 /* ============================================================
- * layout.css — 页面骨架
+ * layout.css — 页面骨架与响应式栅格
  * ============================================================ */
 
 .container {
-  max-width: 1120px;
+  width: 100%;
+  max-width: 1240px;
   margin: 0 auto;
-  padding: 0 20px;
+  padding: 0 24px;
 }
 
-/* ---------- 报头 Header ---------- */
+/* ---------- 顶部玻璃态 Header ---------- */
 .site-header {
   position: sticky;
   top: 0;
-  z-index: 10;
-  background: rgba(22, 36, 66, 0.88);
-  backdrop-filter: blur(10px);
-  border-bottom: 3px double var(--ink);
-  padding: 14px 0 16px;
+  z-index: 40;
+  background: rgba(6, 13, 27, 0.78);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border-bottom: 1px solid var(--border);
 }
 
 .header-inner {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 16px;
-  flex-wrap: wrap;
+  gap: 20px;
+  padding-top: 16px;
+  padding-bottom: 14px;
 }
 
 .brand {
+  display: flex;
+  align-items: center;
+  gap: 13px;
   min-width: 0;
+  flex: 1 1 auto;
+}
+
+.brand-logo {
+  width: 46px;
+  height: 46px;
+  border-radius: 12px;
+  object-fit: contain;
+  background: #ffffff;
+  padding: 3px;
+  border: 1.5px solid rgba(147, 197, 253, 0.42);
+  box-shadow:
+    0 6px 18px rgba(2, 6, 18, 0.5),
+    0 0 14px rgba(59, 130, 246, 0.22);
+  flex-shrink: 0;
+  transition: transform 0.25s var(--ease-out), box-shadow 0.25s var(--ease-out);
+}
+
+.brand-logo:hover {
+  transform: scale(1.04);
+  box-shadow:
+    0 8px 20px rgba(2, 6, 18, 0.55),
+    0 0 20px rgba(96, 165, 250, 0.4);
+}
+
+.brand-text {
+  min-width: 0;
+  flex: 1 1 auto;
+}
+
+.brand-meta {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+
+.brand-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--blue-bright);
+  box-shadow: 0 0 10px rgba(96, 165, 250, 0.8);
+  flex-shrink: 0;
+}
+
+.brand-season {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--blue-bright);
 }
 
 .brand-name {
   margin: 0;
-  font-family: var(--font-kai);
-  font-size: clamp(26px, 4vw, 42px);
-  font-weight: 800;
-  line-height: 1.2;
-  color: var(--ink);
-  letter-spacing: 0.04em;
+  font-size: clamp(18px, 2.3vw, 26px);
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  color: var(--text-1);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
-.brand-season {
-  display: inline-block;
-  margin-top: 4px;
-  padding: 2px 10px 2px 0;
-  font-family: var(--font-kai);
-  font-size: 13px;
-  color: var(--ink-3);
-  border-top: 1px solid var(--ink-3);
-  letter-spacing: 0.12em;
+/* ---------- 快捷锚点导航条 ---------- */
+.section-nav {
+  border-top: 1px solid rgba(147, 197, 253, 0.08);
+  background: rgba(8, 17, 36, 0.45);
 }
 
-.brand-season::before {
-  content: "◆ ";
-  color: var(--ink);
+.section-nav-inner {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
 }
 
-/* ---------- 主布局 ---------- */
+.section-nav-inner::-webkit-scrollbar {
+  display: none;
+}
+
+.nav-pill {
+  flex: 0 0 auto;
+  padding: 5px 13px;
+  border-radius: var(--radius-pill);
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--text-3);
+  border: 1px solid transparent;
+  transition:
+    color 0.2s var(--ease-out),
+    background 0.2s var(--ease-out),
+    border-color 0.2s var(--ease-out);
+  white-space: nowrap;
+}
+
+.nav-pill:hover {
+  color: var(--text-1);
+  background: rgba(59, 130, 246, 0.12);
+}
+
+.nav-pill.is-active {
+  color: var(--text-1);
+  background: rgba(59, 130, 246, 0.22);
+  border-color: rgba(96, 165, 250, 0.42);
+  font-weight: 600;
+}
+
+/* ---------- 主内容双栏布局 ---------- */
 .layout {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 380px;
+  grid-template-columns: minmax(0, 1.52fr) minmax(330px, 1fr);
   gap: 24px;
   align-items: start;
-  padding-top: 24px;
-  padding-bottom: 24px;
+  padding-top: 28px;
+  padding-bottom: 48px;
 }
 
 .column {
   min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
 }
 
-@media (max-width: 900px) {
-  .layout {
-    grid-template-columns: 1fr;
-  }
+.scroll-section {
+  scroll-margin-top: var(--header-offset);
 }
 
 /* ---------- 页脚 ---------- */
 .site-footer {
-  border-top: 1px solid var(--ink);
-  padding: 16px 0;
-  color: var(--ink-3);
-  font-size: 12px;
-  text-align: center;
+  border-top: 1px solid var(--border);
+  background: rgba(5, 11, 24, 0.65);
+  padding: 24px 0 calc(24px + env(safe-area-inset-bottom, 0px));
 }
 
-.site-footer p {
+.footer-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.footer-brand,
+.footer-note {
   margin: 0;
+  font-size: 12px;
+  color: var(--text-3);
 }
 
-@media (max-width: 600px) {
-  .container {
-    padding: 0 14px;
+.footer-brand {
+  font-weight: 500;
+  color: var(--text-2);
+}
+
+/* ---------- 响应式断点 ---------- */
+@media (max-width: 1040px) {
+  .layout {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding-top: 22px;
   }
 
-  .site-header {
-    position: static;
+  .column {
+    gap: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  :root {
+    --header-offset: 168px;
+  }
+
+  .container {
+    padding: 0 16px;
+  }
+
+  .header-inner {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+    padding-top: 12px;
+    padding-bottom: 12px;
+  }
+
+  .brand-logo {
+    width: 38px;
+    height: 38px;
+    border-radius: 10px;
+  }
+
+  .brand-name {
+    white-space: normal;
+    font-size: 18px;
+  }
+
+  .footer-inner {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 0 12px;
+  }
+
+  .section-nav-inner {
+    gap: 4px;
+    padding-right: 20px;
+    mask-image: linear-gradient(to right, #000 88%, transparent 100%);
+    -webkit-mask-image: linear-gradient(to right, #000 88%, transparent 100%);
+  }
+
+  .nav-pill {
+    padding: 5px 10px;
+    font-size: 12px;
+  }
+
+  .layout {
+    padding-top: 16px;
+    padding-bottom: 36px;
+    gap: 16px;
+  }
+
+  .column {
+    gap: 16px;
   }
 }

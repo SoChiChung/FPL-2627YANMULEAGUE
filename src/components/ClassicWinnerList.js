@@ -146,6 +146,7 @@ function buildRow({ gw, winner, squad, isCurrent }) {
   row.className = 'cw-row';
   row.dataset.gw = gw;
   if (isCurrent) row.classList.add('is-current');
+  if (winner) row.classList.add('has-winner');
 
   const initialStatus = squad ? normalizeStatus(squad.status) : 'missing';
   const badge = badgeFor(winner, initialStatus);
