@@ -251,6 +251,13 @@
       "wechatName": "Tissier",
       "avatarBaseName": "GW13",
       "awardImageBaseName": "GW13"
+    },
+    {
+      "gameweek": 14,
+      "fplId": "30105",
+      "wechatName": "晴微蓝",
+      "avatarBaseName": "GW14",
+      "awardImageBaseName": "GW14"
     }
   ],
   "picks3WeeklyWinners": [
@@ -275,7 +282,7 @@
   ],
   "picks3PrizePool": {
     "basePrizePerWeek": 5,
-    "currentGameweek": 13
+    "currentGameweek": 14
   },
   "predictionLeaderboard": {
     "totalPrizePool": 190,

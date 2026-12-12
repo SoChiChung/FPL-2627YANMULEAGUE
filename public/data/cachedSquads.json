@@ -1,7 +1,7 @@
 {
   "_generatedBy": "scripts/build-fpl-cache.js",
   "_mode": "real",
-  "_generatedAt": "2026-12-12T08:21:47.239Z",
+  "_generatedAt": "2026-12-12T08:38:24.241Z",
   "_note": "本文件为构建产物，由脚本生成后随仓库提交，前端只读；不要手工编辑。逐轮结算状态见各 squad 的 status 字段。全部数据均来自 FPL 官方 API，无任何 Mock 兜底。",
   "_failures": [],
   "squads": [
@@ -1395,6 +1395,113 @@
       ],
       "status": "settled",
       "fetchedAt": "2026-12-12T08:21:47.238Z"
+    },
+    {
+      "gameweek": 14,
+      "fplId": "30105",
+      "totalPoints": 90,
+      "grossPoints": 90,
+      "transferCost": 0,
+      "captain": "B.Fernandes",
+      "viceCaptain": "Calvert-Lewin",
+      "players": [
+        {
+          "name": "Raya",
+          "position": "GK",
+          "club": "ARS",
+          "points": 3
+        },
+        {
+          "name": "Konsa",
+          "position": "DEF",
+          "club": "ARS",
+          "points": 3
+        },
+        {
+          "name": "Muharemović",
+          "position": "DEF",
+          "club": "LEE",
+          "points": 4
+        },
+        {
+          "name": "De Cuyper",
+          "position": "DEF",
+          "club": "BHA",
+          "points": 6
+        },
+        {
+          "name": "Manzambi",
+          "position": "MID",
+          "club": "AVL",
+          "points": 1
+        },
+        {
+          "name": "Tavernier",
+          "position": "MID",
+          "club": "BOU",
+          "points": 2
+        },
+        {
+          "name": "B.Fernandes",
+          "position": "MID",
+          "club": "MUN",
+          "points": 48,
+          "isCaptain": true
+        },
+        {
+          "name": "Rogers",
+          "position": "MID",
+          "club": "CHE",
+          "points": 3
+        },
+        {
+          "name": "Haaland",
+          "position": "FWD",
+          "club": "MCI",
+          "points": 6
+        },
+        {
+          "name": "N.Jackson",
+          "position": "FWD",
+          "club": "AVL",
+          "points": 1
+        },
+        {
+          "name": "Calvert-Lewin",
+          "position": "FWD",
+          "club": "LEE",
+          "points": 13,
+          "isViceCaptain": true
+        }
+      ],
+      "bench": [
+        {
+          "name": "Dubravka",
+          "position": "GK",
+          "club": "TOT",
+          "points": 0
+        },
+        {
+          "name": "Mendy",
+          "position": "DEF",
+          "club": "HUL",
+          "points": 0
+        },
+        {
+          "name": "Calafiori",
+          "position": "DEF",
+          "club": "ARS",
+          "points": 0
+        },
+        {
+          "name": "M.Sangaré",
+          "position": "MID",
+          "club": "BRE",
+          "points": 0
+        }
+      ],
+      "status": "settled",
+      "fetchedAt": "2026-12-12T08:38:24.234Z"
     }
   ]
 }
