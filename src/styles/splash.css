@@ -1,5 +1,5 @@
 /* ============================================================
- * splash.css — 开屏加载动画（主题：2627烟幕二群联赛）
+ * splash.css — 手绘童趣开屏动画（2627烟幕二群联赛）
  * ============================================================ */
 
 .splash-screen {
@@ -10,47 +10,63 @@
   align-items: center;
   justify-content: center;
   padding: 24px;
-  background: radial-gradient(circle at 50% 42%, #0c1d3e 0%, #050b18 68%, #030711 100%);
+  background:
+    radial-gradient(540px 420px at 20% 20%, rgba(254, 240, 138, 0.45), transparent 65%),
+    radial-gradient(520px 420px at 82% 78%, rgba(199, 220, 255, 0.5), transparent 65%),
+    var(--paper-bg);
   overflow: hidden;
   transition:
-    opacity 0.65s var(--ease-out),
-    transform 0.65s var(--ease-out),
-    visibility 0.65s;
+    opacity 0.6s var(--ease-out),
+    transform 0.6s var(--ease-out),
+    visibility 0.6s;
 }
 
 .splash-screen.is-hidden {
   opacity: 0;
-  transform: scale(1.025);
+  transform: translateY(-10px) scale(1.02);
   visibility: hidden;
   pointer-events: none;
 }
 
-/* 中心呼吸蓝光 */
-.splash-aura {
-  position: absolute;
-  width: min(560px, 92vw);
-  height: min(560px, 92vw);
-  border-radius: 50%;
-  background: radial-gradient(
-    circle,
-    rgba(59, 130, 246, 0.24) 0%,
-    rgba(37, 99, 235, 0.08) 42%,
-    transparent 70%
-  );
-  filter: blur(22px);
-  animation: splashAuraPulse 2.4s ease-in-out infinite alternate;
-}
-
-/* 极淡几何网格线 */
-.splash-grid {
+/* 漂浮的手绘涂鸦 */
+.splash-doodles {
   position: absolute;
   inset: 0;
-  background-image:
-    linear-gradient(rgba(147, 197, 253, 0.04) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(147, 197, 253, 0.04) 1px, transparent 1px);
-  background-size: 48px 48px;
-  mask-image: radial-gradient(circle at 50% 50%, #000 18%, transparent 72%);
-  -webkit-mask-image: radial-gradient(circle at 50% 50%, #000 18%, transparent 72%);
+  pointer-events: none;
+}
+
+.doodle {
+  position: absolute;
+  opacity: 0;
+  animation: doodlePop 0.7s var(--ease-bounce) forwards, doodleBob 3.2s ease-in-out infinite alternate;
+}
+
+.doodle-star-1 {
+  width: 38px;
+  top: 22%;
+  left: 18%;
+  animation-delay: 0.12s, 0.6s;
+}
+
+.doodle-squiggle {
+  width: 64px;
+  top: 25%;
+  right: 18%;
+  animation-delay: 0.22s, 0.8s;
+}
+
+.doodle-star-2 {
+  width: 32px;
+  bottom: 24%;
+  left: 22%;
+  animation-delay: 0.28s, 0.5s;
+}
+
+.doodle-dots {
+  width: 44px;
+  bottom: 22%;
+  right: 20%;
+  animation-delay: 0.34s, 0.9s;
 }
 
 .splash-content {
@@ -63,18 +79,18 @@
   max-width: 100%;
 }
 
-/* 徽标 + 旋转蓝环 */
+/* 手绘虚线圈 + 弹簧弹入 Logo */
 .splash-emblem {
   position: relative;
-  width: 112px;
-  height: 112px;
-  margin-bottom: 22px;
+  width: 132px;
+  height: 132px;
+  margin-bottom: 20px;
   display: flex;
   align-items: center;
   justify-content: center;
   opacity: 0;
-  transform: scale(0.86);
-  animation: splashEmblemIn 0.72s var(--ease-out) 0.08s forwards;
+  transform: scale(0.75) rotate(-6deg);
+  animation: splashEmblemBounce 0.78s var(--ease-bounce) 0.06s forwards;
 }
 
 .splash-ring {
@@ -82,126 +98,134 @@
   inset: 0;
   width: 100%;
   height: 100%;
-  overflow: visible;
 }
 
-.splash-ring-track {
-  stroke: rgba(147, 197, 253, 0.18);
-}
-
-.splash-ring-arc {
-  stroke: var(--blue-bright);
-  stroke-dasharray: 116 220;
-  transform-origin: 56px 56px;
-  filter: drop-shadow(0 0 10px rgba(96, 165, 250, 0.72));
-  animation: splashSpin 2.2s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite;
+.splash-ring-dashed {
+  stroke: var(--crayon-blue-bright);
+  transform-origin: 66px 66px;
+  animation: splashSpinSlow 14s linear infinite;
 }
 
 .splash-logo-wrap {
-  width: 84px;
-  height: 84px;
-  border-radius: 50%;
+  width: 102px;
+  height: 102px;
+  border-radius: 52% 48% 50% 50% / 48% 52% 48% 52%;
   overflow: hidden;
   background: #ffffff;
-  padding: 5px;
-  border: 1.5px solid rgba(191, 219, 254, 0.5);
-  box-shadow:
-    0 10px 28px rgba(3, 7, 18, 0.65),
-    0 0 24px rgba(59, 130, 246, 0.35);
+  padding: 6px;
+  border: 2.5px solid var(--ink);
+  box-shadow: 5px 5px 0 var(--pastel-yellow-deep);
 }
 
 .splash-logo {
   width: 100%;
   height: 100%;
   object-fit: contain;
-  border-radius: 50%;
 }
 
 .splash-kicker {
-  font-size: 11px;
+  font-family: var(--font-display);
+  font-size: 11.5px;
   font-weight: 600;
-  letter-spacing: 0.24em;
-  color: var(--blue-bright);
-  text-transform: uppercase;
-  margin-bottom: 10px;
+  letter-spacing: 0.16em;
+  color: var(--crayon-blue);
+  background: var(--pastel-blue);
+  border: 1.5px solid var(--ink);
+  border-radius: 999px;
+  padding: 3px 14px;
+  margin-bottom: 12px;
   opacity: 0;
   transform: translateY(10px);
-  animation: splashFadeUp 0.65s var(--ease-out) 0.24s forwards;
+  animation: splashFadeUp 0.55s var(--ease-out) 0.2s forwards;
 }
 
 .splash-title {
-  font-size: clamp(26px, 5.4vw, 40px);
-  font-weight: 800;
-  letter-spacing: 0.08em;
+  position: relative;
+  font-family: var(--font-display);
+  font-size: clamp(28px, 5.5vw, 42px);
+  font-weight: 700;
+  letter-spacing: 0.04em;
   line-height: 1.25;
-  background: linear-gradient(
-    110deg,
-    #dbeafe 0%,
-    #ffffff 36%,
-    #93c5fd 52%,
-    #ffffff 68%,
-    #bfdbfe 100%
-  );
-  background-size: 220% 100%;
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
+  color: var(--ink);
   opacity: 0;
-  transform: translateY(14px);
-  animation:
-    splashFadeUp 0.72s var(--ease-out) 0.34s forwards,
-    splashShimmer 2.4s ease-in-out 0.7s infinite;
+  transform: translateY(12px);
+  animation: splashFadeUp 0.6s var(--ease-out) 0.3s forwards;
+}
+
+.splash-title span {
+  position: relative;
+  display: inline-block;
+  padding: 0 6px;
+}
+
+/* 蜡笔荧光黄手绘下划线 */
+.splash-title span::after {
+  content: "";
+  position: absolute;
+  left: 2px;
+  right: 2px;
+  bottom: 4px;
+  height: 11px;
+  background: var(--pastel-yellow-deep);
+  border-radius: 8px 14px 6px 12px;
+  z-index: -1;
+  transform: rotate(-0.8deg);
 }
 
 .splash-subtitle {
   margin-top: 8px;
-  font-size: clamp(13px, 2.4vw, 15px);
-  font-weight: 400;
-  letter-spacing: 0.18em;
-  color: var(--text-3);
+  font-size: clamp(14px, 2.4vw, 16px);
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: var(--ink-2);
   opacity: 0;
   transform: translateY(10px);
-  animation: splashFadeUp 0.65s var(--ease-out) 0.48s forwards;
+  animation: splashFadeUp 0.55s var(--ease-out) 0.42s forwards;
 }
 
 .splash-progress {
   position: relative;
-  width: min(220px, 60vw);
-  height: 2px;
-  margin-top: 28px;
+  width: min(220px, 62vw);
+  height: 10px;
+  margin-top: 26px;
   border-radius: 999px;
-  background: rgba(147, 197, 253, 0.14);
+  background: #ffffff;
+  border: 2px solid var(--ink);
+  box-shadow: 2px 2px 0 rgba(35, 39, 56, 0.16);
   overflow: hidden;
   opacity: 0;
-  animation: splashFadeIn 0.4s ease 0.42s forwards;
+  animation: splashFadeIn 0.35s ease 0.36s forwards;
 }
 
 .splash-progress-bar {
   position: absolute;
   inset: 0;
-  border-radius: inherit;
-  background: linear-gradient(90deg, rgba(59, 130, 246, 0.2), #60a5fa 65%, #e0f2fe 100%);
+  background: repeating-linear-gradient(
+    -45deg,
+    var(--crayon-blue-bright) 0 12px,
+    var(--crayon-sun) 12px 24px
+  );
   transform-origin: left center;
   transform: scaleX(0);
-  animation: splashProgress 1.35s var(--ease-out) 0.32s forwards;
+  animation: splashProgress 1.3s var(--ease-out) 0.3s forwards;
 }
 
-@keyframes splashAuraPulse {
-  from { transform: scale(0.94); opacity: 0.72; }
-  to { transform: scale(1.06); opacity: 1; }
+@keyframes doodlePop {
+  from { opacity: 0; transform: scale(0.5); }
+  to { opacity: 0.92; transform: scale(1); }
 }
 
-@keyframes splashEmblemIn {
-  to { opacity: 1; transform: scale(1); }
+@keyframes doodleBob {
+  from { transform: translateY(0) rotate(-4deg); }
+  to { transform: translateY(-7px) rotate(5deg); }
 }
 
-@keyframes splashSpin {
-  0% { transform: rotate(0deg); }
-  100% { transform: rotate(360deg); }
+@keyframes splashEmblemBounce {
+  to { opacity: 1; transform: scale(1) rotate(0deg); }
 }
 
-@keyframes splashDraw {
-  to { stroke-dashoffset: 0; }
+@keyframes splashSpinSlow {
+  to { transform: rotate(360deg); }
 }
 
 @keyframes splashFadeUp {
@@ -212,27 +236,27 @@
   to { opacity: 1; }
 }
 
-@keyframes splashShimmer {
-  0% { background-position: 100% 0; }
-  100% { background-position: -100% 0; }
-}
-
 @keyframes splashProgress {
   0% { transform: scaleX(0); }
-  65% { transform: scaleX(0.84); }
+  70% { transform: scaleX(0.86); }
   100% { transform: scaleX(1); }
 }
 
+@media (max-width: 600px) {
+  .doodle-star-1 { left: 8%; top: 16%; width: 30px; }
+  .doodle-squiggle { right: 8%; top: 18%; width: 48px; }
+  .doodle-star-2 { left: 10%; bottom: 18%; width: 26px; }
+  .doodle-dots { right: 10%; bottom: 16%; width: 34px; }
+}
+
 @media (prefers-reduced-motion: reduce) {
-  .splash-aura,
-  .splash-ring-arc,
-  .splash-title {
+  .doodle,
+  .splash-ring-dashed {
     animation: none;
+    opacity: 0.85;
   }
 
   .splash-emblem,
-  .splash-shield,
-  .splash-monogram,
   .splash-kicker,
   .splash-title,
   .splash-subtitle,
@@ -240,7 +264,6 @@
   .splash-progress-bar {
     opacity: 1;
     transform: none;
-    stroke-dashoffset: 0;
     animation: none;
   }
 }

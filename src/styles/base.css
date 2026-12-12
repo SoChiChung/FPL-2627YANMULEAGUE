@@ -1,5 +1,5 @@
 /* ============================================================
- * base.css — 基础重置、排版与深蓝氛围底景
+ * base.css — 奶油画纸质感、彩铅肌理与基础排版
  * ============================================================ */
 
 *,
@@ -11,7 +11,7 @@
 html {
   scroll-behavior: smooth;
   -webkit-text-size-adjust: 100%;
-  background-color: var(--bg-canvas);
+  background-color: var(--paper-bg);
 }
 
 body {
@@ -20,10 +20,10 @@ body {
   min-height: 100vh;
   overflow-x: hidden;
   font-family: var(--font-sans);
-  font-size: 14px;
-  line-height: 1.6;
-  color: var(--text-1);
-  background-color: var(--bg-canvas);
+  font-size: 16px;
+  line-height: 1.7;
+  color: var(--ink);
+  background-color: var(--paper-bg);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
@@ -32,17 +32,60 @@ body.is-splashing {
   overflow: hidden;
 }
 
-/* 克制的深蓝径向光晕背景 */
-.ambient-bg {
+/* 温润奶油画纸 + 极细彩铅颗粒纹理 + 柔和阳光粉彩晕染 */
+.paper-canvas {
   position: fixed;
   inset: 0;
   z-index: 0;
   pointer-events: none;
   background:
-    radial-gradient(920px 520px at 18% -10%, rgba(37, 99, 235, 0.22), transparent 62%),
-    radial-gradient(760px 460px at 88% 4%, rgba(14, 165, 233, 0.12), transparent 60%),
-    radial-gradient(640px 420px at 50% 108%, rgba(29, 78, 216, 0.14), transparent 65%),
-    linear-gradient(180deg, #071124 0%, #050b18 48%, #040914 100%);
+    radial-gradient(620px 440px at 12% 8%, rgba(254, 240, 138, 0.34), transparent 65%),
+    radial-gradient(680px 480px at 90% 10%, rgba(199, 220, 255, 0.38), transparent 65%),
+    radial-gradient(560px 420px at 84% 88%, rgba(254, 226, 226, 0.32), transparent 62%),
+    radial-gradient(500px 380px at 10% 92%, rgba(224, 246, 235, 0.36), transparent 62%),
+    var(--paper-bg);
+}
+
+.paper-canvas::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  opacity: 0.35;
+  background-image: radial-gradient(rgba(35, 39, 56, 0.08) 0.75px, transparent 0.75px);
+  background-size: 18px 18px;
+}
+
+/* 稀疏手绘小装饰（克制留白） */
+.page-doodles {
+  position: fixed;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.bg-doodle {
+  position: absolute;
+}
+
+.bg-doodle-tl {
+  top: 136px;
+  left: 22px;
+  width: 54px;
+  height: 54px;
+}
+
+.bg-doodle-tr {
+  top: 164px;
+  right: 26px;
+  width: 88px;
+  height: 32px;
+}
+
+@media (max-width: 1320px) {
+  .page-doodles {
+    display: none;
+  }
 }
 
 .site-header,
@@ -59,7 +102,7 @@ img {
 }
 
 a {
-  color: var(--blue-bright);
+  color: var(--crayon-blue);
   text-decoration: none;
 }
 
@@ -70,28 +113,29 @@ button {
 
 code {
   font-family: var(--font-mono);
-  font-size: 0.9em;
-  padding: 2px 6px;
-  border-radius: 5px;
-  background: rgba(59, 130, 246, 0.14);
-  color: var(--blue-ice);
+  font-size: 0.88em;
+  padding: 2px 7px;
+  border-radius: 7px;
+  background: var(--pastel-blue);
+  color: var(--crayon-blue);
+  border: 1px solid rgba(31, 87, 219, 0.22);
 }
 
 button:focus-visible,
 a:focus-visible {
-  outline: 2px solid var(--blue-bright);
+  outline: 2.5px dashed var(--crayon-blue);
   outline-offset: 2px;
 }
 
 ::selection {
-  background: rgba(59, 130, 246, 0.35);
-  color: #ffffff;
+  background: var(--pastel-yellow-deep);
+  color: var(--ink);
 }
 
-/* 优雅的细滚动条 */
+/* 温柔圆润滚动条 */
 ::-webkit-scrollbar {
-  width: 6px;
-  height: 6px;
+  width: 7px;
+  height: 7px;
 }
 
 ::-webkit-scrollbar-track {
@@ -99,12 +143,12 @@ a:focus-visible {
 }
 
 ::-webkit-scrollbar-thumb {
-  background: rgba(147, 197, 253, 0.18);
+  background: rgba(35, 39, 56, 0.18);
   border-radius: 999px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: rgba(147, 197, 253, 0.34);
+  background: rgba(31, 87, 219, 0.35);
 }
 
 @media (prefers-reduced-motion: reduce) {

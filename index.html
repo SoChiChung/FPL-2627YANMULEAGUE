@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <meta name="theme-color" content="#060d1b" />
+  <meta name="theme-color" content="#fcf6e8" />
   <link rel="icon" type="image/jpeg" href="./assets/logo.jpg" />
   <link rel="apple-touch-icon" href="./assets/logo.jpg" />
   <title>2627烟幕二群联赛 · 18岁的蓝在sunny时刻</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;600;700;800&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet" />
   <!-- 使用标准 stylesheet 加载，兼容 Vite 构建与静态目录预览 -->
   <link rel="stylesheet" href="./src/styles/theme.css" />
   <link rel="stylesheet" href="./src/styles/base.css" />
@@ -18,22 +18,38 @@
   <link rel="stylesheet" href="./src/styles/components.css" />
 </head>
 <body class="is-splashing">
-  <!-- ==================== 开屏加载动画：2627 烟幕二群联赛 ==================== -->
+  <!-- ==================== 开屏加载动画：手绘童趣插画风 ==================== -->
   <div class="splash-screen" id="splashScreen" role="status" aria-live="polite" aria-label="2627烟幕二群联赛加载中">
-    <div class="splash-aura" aria-hidden="true"></div>
-    <div class="splash-grid" aria-hidden="true"></div>
+    <div class="splash-doodles" aria-hidden="true">
+      <svg class="doodle doodle-star-1" viewBox="0 0 40 40" fill="none">
+        <path d="M20 4C21.5 13 27 18.5 36 20C27 21.5 21.5 27 20 36C18.5 27 13 21.5 4 20C13 18.5 18.5 13 20 4Z" fill="#fde047" stroke="#232738" stroke-width="2.2" stroke-linejoin="round" />
+      </svg>
+      <svg class="doodle doodle-squiggle" viewBox="0 0 64 26" fill="none">
+        <path d="M4 16C11 5 18 5 24 14C30 23 37 22 43 12C49 3 55 5 60 14" stroke="#3b76f6" stroke-width="3.2" stroke-linecap="round" />
+      </svg>
+      <svg class="doodle doodle-star-2" viewBox="0 0 36 36" fill="none">
+        <path d="M18 4L21.5 13.5L31 15L23.5 21.5L26 31L18 25.5L10 31L12.5 21.5L5 15L14.5 13.5L18 4Z" fill="#fca5a5" stroke="#232738" stroke-width="2.2" stroke-linejoin="round" />
+      </svg>
+      <svg class="doodle doodle-dots" viewBox="0 0 48 48" fill="none">
+        <circle cx="12" cy="14" r="5" fill="#86efac" stroke="#232738" stroke-width="2" />
+        <circle cx="34" cy="12" r="3.5" fill="#93c5fd" stroke="#232738" stroke-width="2" />
+        <circle cx="28" cy="34" r="6" fill="#fde68a" stroke="#232738" stroke-width="2" />
+      </svg>
+    </div>
+
     <div class="splash-content">
       <div class="splash-emblem">
-        <svg class="splash-ring" viewBox="0 0 112 112" fill="none" aria-hidden="true">
-          <circle class="splash-ring-track" cx="56" cy="56" r="52" stroke-width="1.2" />
-          <circle class="splash-ring-arc" cx="56" cy="56" r="52" stroke-width="2" stroke-linecap="round" />
+        <svg class="splash-ring" viewBox="0 0 132 132" fill="none" aria-hidden="true">
+          <circle class="splash-ring-dashed" cx="66" cy="66" r="61" stroke-width="2.4" stroke-dasharray="9 9" stroke-linecap="round" />
         </svg>
         <div class="splash-logo-wrap">
           <img class="splash-logo" src="./assets/logo.jpg" alt="2627 烟幕二群联赛 Logo" />
         </div>
       </div>
       <div class="splash-kicker">2026 / 27 SEASON · FPL PRIVATE LEAGUE</div>
-      <div class="splash-title">2627 烟幕二群联赛</div>
+      <div class="splash-title">
+        <span>2627 烟幕二群联赛</span>
+      </div>
       <div class="splash-subtitle">18岁的蓝在sunny时刻</div>
       <div class="splash-progress" aria-hidden="true">
         <div class="splash-progress-bar"></div>
@@ -41,14 +57,24 @@
     </div>
   </div>
 
-  <!-- 背景氛围光层（克制深海蓝） -->
-  <div class="ambient-bg" aria-hidden="true"></div>
+  <!-- 温润奶油纸底纹 + 稀疏手绘小涂鸦 -->
+  <div class="paper-canvas" aria-hidden="true"></div>
+  <div class="page-doodles" aria-hidden="true">
+    <svg class="bg-doodle bg-doodle-tl" viewBox="0 0 90 90" fill="none">
+      <path d="M45 14C47 30 60 43 76 45C60 47 47 60 45 76C43 60 30 47 14 45C30 43 43 30 45 14Z" fill="#fef08a" stroke="#232738" stroke-width="2" stroke-linejoin="round" opacity="0.55" />
+    </svg>
+    <svg class="bg-doodle bg-doodle-tr" viewBox="0 0 120 42" fill="none">
+      <path d="M6 26C18 8 30 8 42 22C54 36 66 34 78 18C90 4 102 6 114 22" stroke="#93c5fd" stroke-width="4" stroke-linecap="round" opacity="0.55" />
+    </svg>
+  </div>
 
   <!-- ==================== 顶部 Header：联赛信息 + 当前 GW 倒计时 ==================== -->
   <header class="site-header">
     <div class="container header-inner">
       <div class="brand">
-        <img class="brand-logo" src="./assets/logo.jpg" alt="2627 烟幕二群联赛 Logo" />
+        <div class="brand-logo-frame">
+          <img class="brand-logo" src="./assets/logo.jpg" alt="2627 烟幕二群联赛 Logo" />
+        </div>
         <div class="brand-text">
           <div class="brand-meta">
             <span class="brand-dot" aria-hidden="true"></span>
@@ -71,7 +97,7 @@
       </div>
     </div>
 
-    <!-- 快捷锚点导航（桌面与移动端均支持一键直达各板块） -->
+    <!-- 快捷锚点导航（贴纸胶囊风） -->
     <nav class="section-nav" aria-label="页面板块导航">
       <div class="container section-nav-inner" id="sectionNav">
         <a class="nav-pill is-active" href="#sec-stats">选人统计</a>

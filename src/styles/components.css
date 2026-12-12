@@ -1,18 +1,18 @@
 /* ============================================================
- * components.css — 全部业务组件样式（深海宝石蓝极简高级风）
+ * components.css — 手绘童趣插画风业务组件样式
  * ============================================================ */
 
-/* ==================== 1. 顶部 GW 状态与倒计时 ==================== */
+/* ==================== 1. 顶部 GW 状态与倒计时贴纸 ==================== */
 .gw-banner {
   display: flex;
   align-items: center;
   gap: 14px;
   flex-shrink: 0;
   padding: 9px 16px;
-  border-radius: var(--radius-md);
-  background: linear-gradient(135deg, rgba(20, 42, 86, 0.85), rgba(11, 24, 52, 0.82));
-  border: 1px solid var(--border-hover);
-  box-shadow: inset 0 1px 0 rgba(191, 219, 254, 0.1);
+  border-radius: var(--wobble-md);
+  background: var(--paper-surface);
+  border: var(--stroke);
+  box-shadow: 4px 4px 0 var(--pastel-blue-deep);
 }
 
 .gw-badge {
@@ -20,40 +20,39 @@
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  min-width: 58px;
+  min-width: 60px;
   padding-right: 14px;
-  border-right: 1px solid var(--border);
+  border-right: 1.5px dashed rgba(35, 39, 56, 0.24);
 }
 
 .gw-badge-num {
-  font-size: 20px;
-  font-weight: 800;
+  font-family: var(--font-display);
+  font-size: 23px;
+  font-weight: 700;
   line-height: 1.1;
-  letter-spacing: -0.02em;
-  color: var(--text-1);
+  color: var(--crayon-blue);
   font-variant-numeric: tabular-nums;
 }
 
 .gw-badge-status {
   margin-top: 4px;
-  padding: 1px 8px;
-  border-radius: var(--radius-pill);
-  font-size: 10.5px;
-  font-weight: 600;
+  padding: 1px 10px;
+  border-radius: 999px;
+  font-size: 12.5px;
+  font-weight: 700;
   line-height: 1.5;
   white-space: nowrap;
+  border: 1.5px solid var(--ink);
 }
 
 .gw-badge-status[data-key="pending"] {
-  background: var(--blue-soft);
-  color: var(--blue-bright);
-  border: 1px solid rgba(96, 165, 250, 0.35);
+  background: var(--pastel-yellow);
+  color: var(--ink);
 }
 
 .gw-badge-status[data-key="finished"] {
-  background: var(--emerald-soft);
-  color: var(--emerald);
-  border: 1px solid rgba(52, 211, 153, 0.3);
+  background: var(--pastel-green);
+  color: var(--crayon-green);
 }
 
 .gw-timer-block {
@@ -61,23 +60,23 @@
 }
 
 .gw-deadline-line {
-  font-size: 11.5px;
-  color: var(--text-3);
-  line-height: 1.35;
+  font-size: 13.5px;
+  color: var(--ink-3);
+  line-height: 1.4;
 }
 
 .gw-countdown {
   margin-top: 2px;
-  font-size: 17px;
+  font-family: var(--font-display);
+  font-size: 20px;
   font-weight: 700;
-  letter-spacing: 0.02em;
-  color: var(--blue-ice);
+  color: var(--ink);
   font-variant-numeric: tabular-nums;
 }
 
-/* ==================== 1.5 每轮 AI 数据周报（太宰治风格） ==================== */
+/* ==================== 1.5 每轮 AI 数据周报（手账便签风） ==================== */
 .wr-wrap {
-  padding-top: 22px;
+  padding-top: 24px;
 }
 
 .wr-wrap[hidden] {
@@ -86,31 +85,24 @@
 
 .wr-card {
   position: relative;
-  padding: 20px 24px 20px 26px;
-  border-radius: var(--radius-lg);
-  background: linear-gradient(
-    135deg,
-    rgba(16, 33, 68, 0.84) 0%,
-    rgba(10, 22, 46, 0.78) 60%,
-    rgba(15, 30, 62, 0.72) 100%
-  );
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
-  border: 1px solid rgba(147, 197, 253, 0.16);
-  box-shadow: var(--shadow-card);
+  padding: 22px 26px;
+  border-radius: var(--wobble-lg);
+  background: linear-gradient(180deg, #fffdf4 0%, #fef9e7 100%);
+  border: var(--stroke);
+  box-shadow: var(--shadow-sun);
   overflow: hidden;
 }
 
-.wr-card::before {
-  content: "";
+/* 右上角小手绘星芒装饰 */
+.wr-card::after {
+  content: "✦";
   position: absolute;
-  top: 16px;
-  bottom: 16px;
-  left: 0;
-  width: 3px;
-  border-radius: 0 3px 3px 0;
-  background: linear-gradient(180deg, var(--blue-bright), var(--blue-deep));
-  box-shadow: 0 0 12px rgba(96, 165, 250, 0.5);
+  top: 14px;
+  right: 18px;
+  font-size: 18px;
+  color: var(--crayon-sun);
+  opacity: 0.85;
+  pointer-events: none;
 }
 
 .wr-head {
@@ -119,7 +111,8 @@
   justify-content: space-between;
   gap: 12px;
   flex-wrap: wrap;
-  margin-bottom: 12px;
+  margin-bottom: 14px;
+  padding-right: 22px;
 }
 
 .wr-head-left {
@@ -132,78 +125,60 @@
 .wr-badge {
   display: inline-flex;
   align-items: center;
-  padding: 2px 9px;
-  border-radius: var(--radius-pill);
-  font-size: 11px;
+  padding: 3px 12px;
+  border-radius: 999px;
+  font-family: var(--font-display);
+  font-size: 13.5px;
   font-weight: 700;
   font-variant-numeric: tabular-nums;
-  letter-spacing: 0.04em;
-  color: var(--blue-ice);
-  background: var(--blue-soft);
-  border: 1px solid rgba(96, 165, 250, 0.34);
+  color: #ffffff;
+  background: var(--crayon-blue);
+  border: 1.5px solid var(--ink);
+  box-shadow: 2px 2px 0 var(--ink);
   flex-shrink: 0;
 }
 
 .wr-title {
   margin: 0;
-  font-size: 15px;
+  font-family: var(--font-display);
+  font-size: 20px;
   font-weight: 700;
-  color: var(--text-1);
-  letter-spacing: 0.02em;
+  color: var(--ink);
 }
 
 .wr-meta {
-  font-size: 11.5px;
-  color: var(--text-3);
-  letter-spacing: 0.04em;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ink-2);
+  padding: 3px 12px;
+  border-radius: 999px;
+  background: var(--pastel-yellow);
+  border: 1.5px dashed rgba(35, 39, 56, 0.35);
 }
 
 .wr-body {
   display: flex;
   flex-direction: column;
-  gap: 8px;
+  gap: 12px;
 }
 
 .wr-body p {
   margin: 0;
-  font-size: 14px;
-  line-height: 1.85;
-  color: var(--text-2);
-  letter-spacing: 0.015em;
+  font-size: 16.5px;
+  line-height: 1.9;
+  color: var(--ink);
 }
 
-@media (max-width: 768px) {
-  .wr-wrap {
-    padding-top: 16px;
-  }
-
-  .wr-card {
-    padding: 16px 16px 16px 18px;
-    border-radius: 14px;
-  }
-
-  .wr-body p {
-    font-size: 13.5px;
-    line-height: 1.8;
-  }
-}
-
-/* ==================== 2. 通用玻璃态卡片 ==================== */
+/* ==================== 2. 通用画纸卡片 ==================== */
 .card {
   position: relative;
-  background: var(--surface-1);
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-lg);
-  box-shadow: var(--shadow-card);
-  padding: 22px;
+  background: var(--paper-surface);
+  border: var(--stroke);
+  border-radius: var(--wobble-lg);
+  box-shadow: var(--shadow-paper);
+  padding: 24px;
   overflow: hidden;
-  transition: border-color 0.25s var(--ease-out);
-}
-
-.card:hover {
-  border-color: rgba(147, 197, 253, 0.19);
+  transition: transform 0.22s var(--ease-out), box-shadow 0.22s var(--ease-out);
 }
 
 .card-header {
@@ -220,31 +195,34 @@
 }
 
 .card-title {
+  position: relative;
   margin: 0;
-  font-size: 17px;
+  font-family: var(--font-display);
+  font-size: 21px;
   font-weight: 700;
   line-height: 1.3;
-  letter-spacing: -0.01em;
-  color: var(--text-1);
-  display: flex;
+  color: var(--ink);
+  display: inline-flex;
   align-items: center;
   gap: 9px;
 }
 
+/* 手绘彩色圆点标记 */
 .card-title::before {
   content: "";
-  width: 3px;
-  height: 16px;
-  border-radius: 999px;
-  background: linear-gradient(180deg, var(--blue-bright), var(--blue-deep));
+  width: 11px;
+  height: 11px;
+  border-radius: 52% 48% 46% 54% / 50% 54% 46% 50%;
+  background: var(--crayon-sun);
+  border: 2px solid var(--ink);
   flex-shrink: 0;
 }
 
 .card-hint {
   display: block;
   margin-top: 4px;
-  font-size: 12px;
-  color: var(--text-3);
+  font-size: 14px;
+  color: var(--ink-3);
 }
 
 /* ==================== 3. 头像 ==================== */
@@ -255,8 +233,8 @@
   object-fit: cover;
   object-position: center;
   flex-shrink: 0;
-  border: 1.5px solid rgba(147, 197, 253, 0.35);
-  background: var(--bg-elevated);
+  border: 2px solid var(--ink);
+  background: var(--pastel-blue);
 }
 
 .avatar-sm {
@@ -273,11 +251,12 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  font-size: 13px;
+  font-family: var(--font-display);
+  font-size: 13.5px;
   font-weight: 700;
-  color: var(--text-1);
-  background: linear-gradient(135deg, #2563eb, #1e3a8a);
-  border-color: rgba(147, 197, 253, 0.4);
+  color: #ffffff;
+  background: var(--crayon-blue-bright);
+  border: 2px solid var(--ink);
 }
 
 /* ==================== 4. 每轮选人统计（ManagerStats） ==================== */
@@ -287,29 +266,31 @@
 
 .ms-sub {
   margin: 5px 0 0;
-  font-size: 12px;
-  color: var(--text-3);
-  line-height: 1.45;
+  font-size: 14px;
+  color: var(--ink-3);
+  line-height: 1.5;
 }
 
 .ms-gw-badge {
   display: inline-flex;
   align-items: center;
-  padding: 4px 12px;
-  border-radius: var(--radius-pill);
-  font-size: 12px;
+  padding: 5px 14px;
+  border-radius: 999px;
+  font-family: var(--font-display);
+  font-size: 14px;
   font-weight: 700;
   font-variant-numeric: tabular-nums;
-  color: var(--blue-ice);
-  background: var(--blue-soft);
-  border: 1px solid rgba(96, 165, 250, 0.32);
+  color: var(--crayon-blue);
+  background: var(--pastel-blue);
+  border: 1.5px solid var(--ink);
+  box-shadow: var(--shadow-sticker-sm);
   flex-shrink: 0;
 }
 
 .ms-layout {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 14px;
+  gap: 16px;
   align-items: stretch;
 }
 
@@ -319,76 +300,76 @@
   display: flex;
   flex-direction: column;
   min-width: 0;
-  border-radius: var(--radius-md);
-  background: var(--surface-2);
-  border: 1px solid var(--border);
-  padding: 14px;
+  border-radius: var(--wobble-md);
+  background: var(--paper-soft);
+  border: 1.5px solid rgba(35, 39, 56, 0.18);
+  padding: 16px;
 }
 
 .ms-tabs {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 4px;
-  padding: 3px;
-  margin-bottom: 12px;
-  border-radius: 10px;
-  background: rgba(5, 11, 24, 0.55);
-  border: 1px solid rgba(147, 197, 253, 0.08);
+  gap: 8px;
+  margin-bottom: 14px;
 }
 
 .ms-tab {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 5px;
-  padding: 6px 6px;
-  border: 0;
-  border-radius: 7px;
-  background: transparent;
-  color: var(--text-3);
-  font-size: 12px;
-  font-weight: 500;
+  gap: 6px;
+  padding: 9px 10px;
+  border: 1.5px solid rgba(35, 39, 56, 0.24);
+  border-radius: var(--wobble-sm);
+  background: var(--paper-surface);
+  color: var(--ink-2);
+  font-family: var(--font-display);
+  font-size: 14.5px;
+  font-weight: 600;
   cursor: pointer;
-  transition: background 0.2s, color 0.2s;
+  transition: transform 0.18s var(--ease-bounce), background 0.18s, box-shadow 0.18s, border-color 0.18s;
   min-width: 0;
 }
 
 .ms-tab:hover {
-  color: var(--text-1);
+  border-color: var(--ink);
+  background: var(--pastel-yellow);
+  transform: translateY(-1px);
 }
 
 .ms-tab.is-active {
-  background: linear-gradient(135deg, rgba(59, 130, 246, 0.3), rgba(37, 99, 235, 0.22));
-  color: var(--text-1);
-  font-weight: 600;
-  box-shadow: inset 0 0 0 1px rgba(96, 165, 250, 0.38);
+  background: var(--crayon-blue);
+  color: #ffffff;
+  border-color: var(--ink);
+  box-shadow: var(--shadow-sticker-sm);
 }
 
 .ms-tab-icon {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 17px;
-  height: 17px;
+  width: 20px;
+  height: 20px;
   border-radius: 50%;
-  font-size: 10px;
-  font-weight: 700;
+  font-size: 11px;
+  font-weight: 800;
+  border: 1.5px solid var(--ink);
   flex-shrink: 0;
 }
 
 .ms-tab-icon-in {
-  background: var(--emerald-soft);
-  color: var(--emerald);
+  background: var(--pastel-green);
+  color: var(--crayon-green);
 }
 
 .ms-tab-icon-cap {
-  background: var(--gold-soft);
-  color: var(--gold);
+  background: var(--pastel-yellow);
+  color: var(--ink);
 }
 
 .ms-tab-icon-out {
-  background: var(--rose-soft);
-  color: var(--rose);
+  background: var(--pastel-red);
+  color: var(--crayon-red);
 }
 
 .ms-tab-text {
@@ -412,35 +393,36 @@
 
 .ms-nav {
   position: absolute;
-  top: 62px;
-  width: 26px;
-  height: 26px;
+  top: 72px;
+  width: 28px;
+  height: 28px;
   border-radius: 50%;
-  border: 1px solid var(--border);
-  background: rgba(8, 18, 38, 0.82);
-  color: var(--text-2);
+  border: 1.5px solid var(--ink);
+  background: var(--paper-surface);
+  color: var(--ink);
   display: inline-flex;
   align-items: center;
   justify-content: center;
   font-size: 16px;
+  font-weight: 700;
   line-height: 1;
   cursor: pointer;
-  transition: border-color 0.2s, color 0.2s, background 0.2s;
+  box-shadow: 2px 2px 0 rgba(35, 39, 56, 0.14);
+  transition: transform 0.18s var(--ease-bounce), background 0.18s;
   z-index: 2;
 }
 
 .ms-nav:hover {
-  border-color: var(--border-active);
-  color: var(--text-1);
-  background: rgba(37, 99, 235, 0.35);
+  background: var(--pastel-yellow);
+  transform: translateY(-1px);
 }
 
 .ms-nav-prev {
-  right: 46px;
+  right: 50px;
 }
 
 .ms-nav-next {
-  right: 14px;
+  right: 16px;
 }
 
 .ms-panel-head {
@@ -448,7 +430,7 @@
   align-items: center;
   gap: 10px;
   margin-bottom: 12px;
-  padding-right: 64px;
+  padding-right: 68px;
 }
 
 .ms-own-block .ms-panel-head {
@@ -459,46 +441,49 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 28px;
-  height: 28px;
-  border-radius: 8px;
-  font-size: 12px;
-  font-weight: 800;
+  width: 30px;
+  height: 30px;
+  border-radius: 10px 8px 11px 9px;
+  font-family: var(--font-display);
+  font-size: 13px;
+  font-weight: 700;
+  border: 1.5px solid var(--ink);
   flex-shrink: 0;
 }
 
 .ms-panel-in .ms-panel-icon {
-  background: var(--emerald-soft);
-  color: var(--emerald);
+  background: var(--pastel-green);
+  color: var(--crayon-green);
 }
 
 .ms-panel-cap .ms-panel-icon {
-  background: var(--gold-soft);
-  color: var(--gold);
+  background: var(--pastel-yellow);
+  color: var(--ink);
 }
 
 .ms-panel-out .ms-panel-icon {
-  background: var(--rose-soft);
-  color: var(--rose);
+  background: var(--pastel-red);
+  color: var(--crayon-red);
 }
 
 .ms-panel-own .ms-panel-icon {
-  background: var(--blue-soft);
-  color: var(--blue-bright);
+  background: var(--pastel-blue);
+  color: var(--crayon-blue);
 }
 
 .ms-panel-title {
   margin: 0;
-  font-size: 14px;
+  font-family: var(--font-display);
+  font-size: 16.5px;
   font-weight: 700;
-  color: var(--text-1);
+  color: var(--ink);
   line-height: 1.25;
 }
 
 .ms-panel-hint {
   margin: 2px 0 0;
-  font-size: 11.5px;
-  color: var(--text-3);
+  font-size: 13.5px;
+  color: var(--ink-3);
 }
 
 .ms-list {
@@ -513,53 +498,58 @@
 .ms-list-2col {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 8px 12px;
+  gap: 9px 12px;
 }
 
 .ms-row {
   display: grid;
-  grid-template-columns: 22px minmax(0, 1fr) auto;
-  gap: 9px;
+  grid-template-columns: 24px minmax(0, 1fr) auto;
+  gap: 10px;
   align-items: center;
-  padding: 7px 8px;
-  border-radius: var(--radius-sm);
-  background: rgba(7, 15, 32, 0.45);
-  border: 1px solid rgba(147, 197, 253, 0.06);
-  transition: background 0.18s, border-color 0.18s;
+  padding: 8px 10px;
+  border-radius: var(--wobble-sm);
+  background: var(--paper-surface);
+  border: 1.5px solid rgba(35, 39, 56, 0.14);
+  transition: border-color 0.18s, transform 0.18s var(--ease-bounce);
 }
 
 .ms-row:hover {
-  background: rgba(24, 46, 92, 0.52);
-  border-color: rgba(147, 197, 253, 0.16);
+  border-color: var(--ink);
+  transform: translateY(-1px);
 }
 
 .ms-rank {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 20px;
-  height: 20px;
-  border-radius: 6px;
-  font-size: 11px;
+  width: 22px;
+  height: 22px;
+  border-radius: 8px;
+  font-family: var(--font-display);
+  font-size: 12px;
   font-weight: 700;
   font-variant-numeric: tabular-nums;
-  color: var(--text-3);
-  background: rgba(147, 197, 253, 0.08);
+  color: var(--ink-2);
+  background: var(--paper-soft);
+  border: 1.5px solid rgba(35, 39, 56, 0.2);
 }
 
 .ms-rank.r1 {
-  background: var(--gold-soft);
-  color: var(--gold);
+  background: var(--pastel-yellow-deep);
+  color: var(--ink);
+  border-color: var(--ink);
 }
 
 .ms-rank.r2 {
-  background: rgba(203, 213, 225, 0.14);
-  color: var(--silver);
+  background: var(--pastel-blue);
+  color: var(--crayon-blue);
+  border-color: var(--ink);
 }
 
 .ms-rank.r3 {
-  background: rgba(212, 154, 106, 0.16);
-  color: var(--bronze);
+  background: var(--pastel-peach);
+  color: var(--ink);
+  border-color: var(--ink);
 }
 
 .ms-main {
@@ -574,18 +564,19 @@
 }
 
 .ms-name {
-  font-size: 13px;
-  font-weight: 600;
-  color: var(--text-1);
+  font-size: 15.5px;
+  font-weight: 700;
+  color: var(--ink);
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
 }
 
 .ms-price {
-  font-size: 11px;
-  font-weight: 500;
-  color: var(--blue-bright);
+  font-family: var(--font-display);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--crayon-blue);
   font-variant-numeric: tabular-nums;
   flex-shrink: 0;
 }
@@ -593,55 +584,57 @@
 .ms-meta {
   display: flex;
   align-items: center;
-  gap: 5px;
-  margin-top: 1px;
-  font-size: 10.5px;
-  color: var(--text-3);
+  gap: 6px;
+  margin-top: 2px;
+  font-size: 12.5px;
+  color: var(--ink-3);
 }
 
 .ms-pos {
-  padding: 0 4px;
-  border-radius: 3px;
-  background: rgba(147, 197, 253, 0.1);
-  color: var(--text-2);
-  font-weight: 600;
-  font-size: 10px;
+  padding: 0 6px;
+  border-radius: 5px;
+  background: var(--pastel-lavender);
+  color: var(--ink-2);
+  font-weight: 700;
+  font-size: 11.5px;
 }
 
 .ms-bar-track {
-  margin-top: 5px;
-  height: 3.5px;
+  margin-top: 6px;
+  height: 6px;
   border-radius: 999px;
-  background: rgba(147, 197, 253, 0.1);
+  background: var(--paper-soft);
+  border: 1px solid rgba(35, 39, 56, 0.14);
   overflow: hidden;
 }
 
 .ms-bar {
   height: 100%;
   border-radius: inherit;
-  background: linear-gradient(90deg, var(--blue-deep), var(--blue-bright));
+  background: var(--crayon-blue-bright);
   transition: width 0.5s var(--ease-out);
 }
 
 .ms-panel-in .ms-bar {
-  background: linear-gradient(90deg, #059669, var(--emerald));
+  background: var(--crayon-green);
 }
 
 .ms-panel-cap .ms-bar {
-  background: linear-gradient(90deg, #b48a3e, var(--gold));
+  background: var(--crayon-sun);
 }
 
 .ms-panel-out .ms-bar {
-  background: linear-gradient(90deg, #be123c, var(--rose));
+  background: var(--crayon-red);
 }
 
 .ms-count {
-  font-size: 13.5px;
+  font-family: var(--font-display);
+  font-size: 16px;
   font-weight: 700;
-  color: var(--text-1);
+  color: var(--ink);
   font-variant-numeric: tabular-nums;
   text-align: right;
-  min-width: 34px;
+  min-width: 44px;
 }
 
 /* ==================== 5. Classic Weekly Winner 手风琴 ==================== */
@@ -652,38 +645,38 @@
 .cw-filter {
   display: inline-flex;
   padding: 3px;
-  border-radius: var(--radius-pill);
-  background: rgba(5, 11, 24, 0.55);
-  border: 1px solid var(--border);
-  gap: 2px;
+  border-radius: 999px;
+  background: var(--paper-soft);
+  border: 1.5px solid var(--ink);
+  gap: 3px;
 }
 
 .filter-pill {
-  padding: 4px 11px;
+  padding: 5px 13px;
   border: 0;
-  border-radius: var(--radius-pill);
+  border-radius: 999px;
   background: transparent;
-  color: var(--text-3);
-  font-size: 12px;
-  font-weight: 500;
+  color: var(--ink-2);
+  font-family: var(--font-display);
+  font-size: 13.5px;
+  font-weight: 600;
   cursor: pointer;
-  transition: background 0.2s, color 0.2s;
+  transition: background 0.18s, color 0.18s;
 }
 
 .filter-pill:hover {
-  color: var(--text-1);
+  color: var(--ink);
 }
 
 .filter-pill.is-active {
-  background: var(--blue-primary);
+  background: var(--crayon-blue);
   color: #ffffff;
-  font-weight: 600;
 }
 
 .cw-list {
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 8px;
 }
 
 .cw-list.is-published-only .cw-row:not(.has-winner) {
@@ -691,35 +684,36 @@
 }
 
 .cw-row {
-  border-radius: var(--radius-md);
-  background: var(--surface-2);
-  border: 1px solid var(--border);
+  border-radius: var(--wobble-md);
+  background: var(--paper-soft);
+  border: 1.5px solid rgba(35, 39, 56, 0.2);
   overflow: hidden;
-  transition: border-color 0.22s var(--ease-out), background 0.22s var(--ease-out), box-shadow 0.22s var(--ease-out);
+  transition: border-color 0.2s, background 0.2s, box-shadow 0.2s;
 }
 
 .cw-row:hover {
-  border-color: var(--border-hover);
-  background: rgba(22, 43, 86, 0.72);
+  border-color: var(--ink);
+  background: var(--paper-surface);
 }
 
 .cw-row.is-current {
-  border-color: rgba(96, 165, 250, 0.42);
+  border-color: var(--crayon-blue);
+  background: var(--pastel-blue);
 }
 
 .cw-row.is-open {
-  border-color: var(--border-active);
-  background: rgba(15, 31, 64, 0.88);
-  box-shadow: 0 10px 26px -12px rgba(29, 78, 216, 0.45);
+  border: 2px solid var(--ink);
+  background: var(--paper-surface);
+  box-shadow: 4px 4px 0 var(--pastel-blue-deep);
 }
 
 .cw-head {
   width: 100%;
   display: grid;
-  grid-template-columns: 36px 56px 58px minmax(0, 1fr) auto 18px;
+  grid-template-columns: 38px 62px 66px minmax(0, 1fr) auto 18px;
   gap: 12px;
   align-items: center;
-  padding: 9px 14px;
+  padding: 11px 14px;
   border: 0;
   background: transparent;
   text-align: left;
@@ -738,75 +732,77 @@
   width: 34px;
   height: 34px;
   border-radius: 50%;
-  border: 1px dashed rgba(147, 197, 253, 0.22);
-  background: rgba(147, 197, 253, 0.03);
+  border: 1.5px dashed rgba(35, 39, 56, 0.25);
+  background: rgba(255, 255, 255, 0.5);
 }
 
 .cw-gw {
-  font-size: 13px;
+  font-family: var(--font-display);
+  font-size: 15px;
   font-weight: 700;
   font-variant-numeric: tabular-nums;
-  color: var(--blue-bright);
-  letter-spacing: 0.02em;
+  color: var(--crayon-blue);
 }
 
 .cw-row.is-current .cw-gw::after {
   content: "";
   display: inline-block;
-  width: 5px;
-  height: 5px;
+  width: 6px;
+  height: 6px;
   margin-left: 5px;
   border-radius: 50%;
-  background: var(--blue-bright);
+  background: var(--crayon-sun);
+  border: 1px solid var(--ink);
   vertical-align: middle;
-  box-shadow: 0 0 8px var(--blue-bright);
 }
 
 .cw-points {
-  font-size: 15px;
+  font-family: var(--font-display);
+  font-size: 17px;
   font-weight: 700;
   font-variant-numeric: tabular-nums;
-  color: var(--text-1);
+  color: var(--ink);
 }
 
 .cw-name {
-  font-size: 14px;
-  font-weight: 500;
-  color: var(--text-2);
+  font-size: 15.5px;
+  font-weight: 600;
+  color: var(--ink-3);
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
 }
 
 .cw-row.has-winner .cw-name {
-  color: var(--text-1);
-  font-weight: 600;
+  color: var(--ink);
+  font-weight: 700;
 }
 
 .cw-status {
-  padding: 2px 9px;
-  border-radius: var(--radius-pill);
-  font-size: 11px;
-  font-weight: 600;
+  padding: 3px 11px;
+  border-radius: 999px;
+  font-size: 12.5px;
+  font-weight: 700;
   white-space: nowrap;
+  border: 1.5px solid transparent;
 }
 
 .cw-status.is-published {
-  background: var(--emerald-soft);
-  color: var(--emerald);
-  border: 1px solid rgba(52, 211, 153, 0.25);
+  background: var(--pastel-green);
+  color: var(--crayon-green);
+  border-color: rgba(29, 154, 102, 0.35);
 }
 
 .cw-status.is-live {
-  background: var(--amber-soft);
-  color: var(--amber);
-  border: 1px solid rgba(251, 191, 36, 0.3);
+  background: var(--pastel-yellow);
+  color: var(--ink);
+  border-color: var(--ink);
 }
 
 .cw-status.is-pending {
-  background: rgba(147, 197, 253, 0.08);
-  color: var(--text-3);
-  border: 1px solid rgba(147, 197, 253, 0.12);
+  background: rgba(255, 255, 255, 0.7);
+  color: var(--ink-3);
+  border-color: rgba(35, 39, 56, 0.16);
 }
 
 .cw-chevron {
@@ -823,23 +819,23 @@
   left: 3px;
   width: 7px;
   height: 7px;
-  border-right: 1.8px solid var(--text-3);
-  border-bottom: 1.8px solid var(--text-3);
+  border-right: 2px solid var(--ink-3);
+  border-bottom: 2px solid var(--ink-3);
   transform: rotate(45deg);
-  transition: transform 0.24s var(--ease-out), border-color 0.2s;
+  transition: transform 0.24s var(--ease-bounce), border-color 0.2s;
 }
 
 .cw-row.is-open .cw-chevron::before {
   transform: translateY(2px) rotate(-135deg);
-  border-color: var(--blue-bright);
+  border-color: var(--crayon-blue);
 }
 
 /* 展开面板 */
 .cw-body {
   display: none;
   padding: 16px;
-  border-top: 1px solid var(--border);
-  background: rgba(6, 13, 28, 0.55);
+  border-top: 1.5px dashed rgba(35, 39, 56, 0.22);
+  background: var(--paper-bg);
 }
 
 .cw-row.is-open .cw-body {
@@ -852,13 +848,14 @@
 
 .cw-fplid {
   grid-column: 1 / -1;
-  font-size: 12px;
-  font-weight: 500;
-  color: var(--blue-bright);
-  padding: 6px 12px;
-  border-radius: var(--radius-sm);
-  background: var(--blue-soft);
-  border: 1px solid rgba(96, 165, 250, 0.22);
+  font-family: var(--font-display);
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--crayon-blue);
+  padding: 7px 12px;
+  border-radius: var(--wobble-sm);
+  background: var(--pastel-blue);
+  border: 1.5px solid rgba(31, 87, 219, 0.25);
 }
 
 .cw-fplid:empty {
@@ -876,43 +873,42 @@
 
 /* ==================== 6. 阵容视图（SquadView） ==================== */
 .squad-summary {
-  padding: 10px 12px;
+  padding: 11px 14px;
   margin-bottom: 12px;
-  border-radius: var(--radius-sm);
-  background: rgba(20, 42, 84, 0.55);
-  border: 1px solid var(--border);
-  font-size: 12.5px;
-  font-weight: 600;
-  color: var(--text-1);
-  line-height: 1.5;
+  border-radius: var(--wobble-sm);
+  background: var(--pastel-yellow);
+  border: 1.5px solid var(--ink);
+  font-size: 14.5px;
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.55;
 }
 
 .squad-cost {
-  color: var(--text-3);
-  font-weight: 500;
+  color: var(--ink-2);
+  font-weight: 600;
 }
 
 .squad-group {
   margin-bottom: 10px;
   padding: 10px 12px;
-  border-radius: var(--radius-sm);
-  background: rgba(12, 25, 50, 0.65);
-  border: 1px solid rgba(147, 197, 253, 0.09);
+  border-radius: var(--wobble-sm);
+  background: var(--paper-surface);
+  border: 1.5px solid rgba(35, 39, 56, 0.16);
 }
 
 .squad-group-bench {
-  background: rgba(8, 16, 34, 0.65);
+  background: var(--paper-soft);
   border-style: dashed;
-  border-color: rgba(147, 197, 253, 0.16);
 }
 
 .squad-group-title {
   margin: 0 0 8px;
-  font-size: 11.5px;
+  font-family: var(--font-display);
+  font-size: 13.5px;
   font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--blue-bright);
+  letter-spacing: 0.04em;
+  color: var(--crayon-blue);
   display: flex;
   align-items: center;
   flex-wrap: wrap;
@@ -920,11 +916,10 @@
 }
 
 .squad-group-note {
-  font-size: 11px;
-  font-weight: 500;
-  letter-spacing: 0;
-  text-transform: none;
-  color: var(--text-3);
+  font-family: var(--font-sans);
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--ink-3);
 }
 
 .player-list {
@@ -935,12 +930,12 @@
 
 .player {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 44px 48px;
+  grid-template-columns: minmax(0, 1fr) 48px 54px;
   gap: 8px;
   align-items: center;
-  padding: 5px 0;
-  border-bottom: 1px solid rgba(147, 197, 253, 0.06);
-  font-size: 13px;
+  padding: 6px 0;
+  border-bottom: 1px dashed rgba(35, 39, 56, 0.12);
+  font-size: 15px;
 }
 
 .player:last-child {
@@ -956,72 +951,75 @@
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
-  font-weight: 500;
-  color: var(--text-1);
+  font-weight: 700;
+  color: var(--ink);
 }
 
 .player-club {
-  font-size: 11.5px;
-  color: var(--text-3);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink-3);
   text-align: center;
 }
 
 .player-points {
-  font-size: 13px;
+  font-family: var(--font-display);
+  font-size: 15px;
   font-weight: 700;
-  color: var(--blue-ice);
+  color: var(--crayon-blue);
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
 
 .player-points.is-uncounted {
-  font-weight: 500;
-  color: var(--text-4);
+  font-weight: 600;
+  color: var(--ink-4);
 }
 
 .mark {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-width: 18px;
-  height: 18px;
+  min-width: 19px;
+  height: 19px;
   padding: 0 4px;
   border-radius: 50%;
-  font-size: 10px;
-  font-weight: 800;
+  font-family: var(--font-display);
+  font-size: 10.5px;
+  font-weight: 700;
+  border: 1.5px solid var(--ink);
   flex-shrink: 0;
 }
 
 .mark-c {
-  background: var(--gold);
-  color: #0b1324;
+  background: var(--crayon-sun);
+  color: var(--ink);
 }
 
 .mark-vc {
-  border: 1px solid var(--blue-bright);
-  color: var(--blue-bright);
-  background: var(--blue-soft);
+  background: var(--pastel-blue);
+  color: var(--crayon-blue);
 }
 
 .squad-source {
   margin-top: 10px;
-  font-size: 11.5px;
-  color: var(--text-4);
+  font-size: 13px;
+  color: var(--ink-3);
 }
 
 /* 颁奖图 */
 .cw-award-link {
   display: block;
-  border-radius: var(--radius-sm);
+  border-radius: var(--wobble-sm);
   overflow: hidden;
-  border: 1px solid var(--border);
-  background: rgba(5, 11, 24, 0.6);
-  transition: transform 0.25s var(--ease-out), border-color 0.25s;
+  border: 2px solid var(--ink);
+  box-shadow: 4px 4px 0 var(--pastel-yellow-deep);
+  background: #ffffff;
+  transition: transform 0.22s var(--ease-bounce);
 }
 
 .cw-award-link:hover {
-  transform: translateY(-2px);
-  border-color: var(--border-active);
+  transform: translateY(-2px) rotate(0.6deg);
 }
 
 .award-image {
@@ -1032,84 +1030,87 @@
 
 .award-empty {
   padding: 28px 16px;
-  border-radius: var(--radius-sm);
-  border: 1px dashed var(--border-hover);
-  background: rgba(12, 25, 50, 0.35);
+  border-radius: var(--wobble-sm);
+  border: 1.5px dashed rgba(35, 39, 56, 0.25);
+  background: var(--paper-surface);
   text-align: center;
-  color: var(--text-3);
+  color: var(--ink-3);
   font-size: 12.5px;
 }
 
 .award-empty .empty-title {
   margin: 0 0 4px;
-  font-size: 13.5px;
-  font-weight: 600;
-  color: var(--text-2);
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--ink);
 }
 
 .award-empty p {
   margin: 4px 0 0;
 }
 
-/* ==================== 7. 奖池胶囊（Picks 3 & 竞猜榜共用） ==================== */
+/* ==================== 7. 奖池贴纸（Picks 3 & 竞猜榜共用） ==================== */
 .prize-pool {
   display: inline-flex;
   align-items: baseline;
   gap: 7px;
-  padding: 5px 12px;
-  border-radius: var(--radius-pill);
-  background: linear-gradient(135deg, rgba(59, 130, 246, 0.18), rgba(230, 194, 117, 0.12));
-  border: 1px solid rgba(96, 165, 250, 0.34);
+  padding: 5px 13px;
+  border-radius: 999px;
+  background: var(--pastel-yellow);
+  border: 1.5px solid var(--ink);
+  box-shadow: var(--shadow-sticker-sm);
   flex-shrink: 0;
 }
 
 .prize-pool-label {
-  font-size: 11px;
-  font-weight: 500;
-  color: var(--text-2);
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ink-2);
 }
 
 .prize-pool-amount {
-  font-size: 15px;
-  font-weight: 800;
-  color: var(--gold);
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--crayon-blue);
   font-variant-numeric: tabular-nums;
 }
 
 /* ==================== 8. Picks 3 Weekly Winner ==================== */
 .picks3-note {
   margin: -8px 0 14px;
-  font-size: 12px;
-  color: var(--text-3);
+  font-size: 14px;
+  color: var(--ink-3);
 }
 
 .picks3-list {
   list-style: none;
   margin: 0;
   padding: 0 4px 0 0;
-  max-height: 390px;
+  max-height: 410px;
   overflow-y: auto;
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 7px;
 }
 
 .p3-row {
   display: flex;
   align-items: center;
   gap: 10px;
-  padding: 8px 11px;
-  border-radius: var(--radius-sm);
-  background: var(--surface-2);
-  border: 1px solid rgba(147, 197, 253, 0.08);
-  font-size: 13px;
+  padding: 9px 12px;
+  border-radius: var(--wobble-sm);
+  background: var(--paper-soft);
+  border: 1.5px solid rgba(35, 39, 56, 0.12);
+  font-size: 14.5px;
 }
 
 .p3-gw {
-  min-width: 44px;
-  font-size: 12px;
+  min-width: 50px;
+  font-family: var(--font-display);
+  font-size: 14px;
   font-weight: 700;
-  color: var(--blue-bright);
+  color: var(--crayon-blue);
   font-variant-numeric: tabular-nums;
   flex-shrink: 0;
 }
@@ -1117,38 +1118,40 @@
 .p3-detail {
   flex: 1;
   min-width: 0;
-  color: var(--text-2);
+  color: var(--ink-2);
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
 }
 
 .p3-pool {
-  font-size: 12px;
+  font-family: var(--font-display);
+  font-size: 13.5px;
   font-weight: 600;
-  color: var(--text-3);
+  color: var(--ink-3);
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
 }
 
 .p3-pool.is-win {
-  color: var(--gold);
+  color: var(--crayon-blue);
   font-weight: 700;
 }
 
 .p3-row.p3-win {
-  background: linear-gradient(135deg, rgba(37, 99, 235, 0.24), rgba(15, 32, 66, 0.8));
-  border-color: rgba(96, 165, 250, 0.42);
+  background: var(--pastel-yellow);
+  border: 1.5px solid var(--ink);
+  box-shadow: 2px 2px 0 rgba(35, 39, 56, 0.14);
 }
 
 .p3-row.p3-win .p3-detail {
-  color: var(--text-1);
-  font-weight: 600;
+  color: var(--ink);
+  font-weight: 700;
 }
 
 .p3-row.p3-future {
-  opacity: 0.42;
-  background: rgba(12, 25, 50, 0.32);
+  opacity: 0.48;
+  background: rgba(247, 239, 224, 0.55);
 }
 
 /* ==================== 9. 竞猜排行榜（PredictionLeaderboard） ==================== */
@@ -1163,19 +1166,20 @@
 
 .lb-item {
   display: grid;
-  grid-template-columns: 26px 36px minmax(0, 1fr) auto;
+  grid-template-columns: 28px 36px minmax(0, 1fr) auto;
   gap: 10px;
   align-items: center;
-  padding: 9px 11px;
-  border-radius: var(--radius-sm);
-  background: var(--surface-2);
-  border: 1px solid rgba(147, 197, 253, 0.08);
-  transition: border-color 0.2s, background 0.2s;
+  padding: 9px 12px;
+  border-radius: var(--wobble-sm);
+  background: var(--paper-soft);
+  border: 1.5px solid rgba(35, 39, 56, 0.14);
+  transition: border-color 0.18s, background 0.18s, transform 0.18s var(--ease-bounce);
 }
 
 .lb-item:hover {
-  border-color: var(--border-hover);
-  background: var(--surface-3);
+  border-color: var(--ink);
+  background: var(--paper-surface);
+  transform: translateY(-1px);
 }
 
 .lb-rank {
@@ -1184,28 +1188,32 @@
   justify-content: center;
   width: 24px;
   height: 24px;
-  border-radius: 7px;
-  font-size: 12px;
+  border-radius: 8px;
+  font-family: var(--font-display);
+  font-size: 12.5px;
   font-weight: 700;
   font-variant-numeric: tabular-nums;
-  color: var(--text-3);
-  background: rgba(147, 197, 253, 0.08);
+  color: var(--ink-2);
+  background: var(--paper-surface);
+  border: 1.5px solid rgba(35, 39, 56, 0.2);
 }
 
 .lb-rank.r1 {
-  background: var(--gold-soft);
-  color: var(--gold);
-  border: 1px solid rgba(230, 194, 117, 0.35);
+  background: var(--pastel-yellow-deep);
+  color: var(--ink);
+  border-color: var(--ink);
 }
 
 .lb-rank.r2 {
-  background: rgba(203, 213, 225, 0.14);
-  color: var(--silver);
+  background: var(--pastel-blue);
+  color: var(--crayon-blue);
+  border-color: var(--ink);
 }
 
 .lb-rank.r3 {
-  background: rgba(212, 154, 106, 0.16);
-  color: var(--bronze);
+  background: var(--pastel-peach);
+  color: var(--ink);
+  border-color: var(--ink);
 }
 
 .lb-meta {
@@ -1213,26 +1221,27 @@
 }
 
 .lb-name {
-  font-size: 13.5px;
-  font-weight: 600;
-  color: var(--text-1);
+  font-size: 15.5px;
+  font-weight: 700;
+  color: var(--ink);
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
 }
 
 .lb-pred {
-  font-size: 11.5px;
-  color: var(--text-3);
+  font-size: 13.5px;
+  color: var(--ink-3);
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
 }
 
 .lb-prize {
-  font-size: 14px;
+  font-family: var(--font-display);
+  font-size: 16.5px;
   font-weight: 700;
-  color: var(--gold);
+  color: var(--crayon-blue);
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
 }
@@ -1240,38 +1249,39 @@
 /* ==================== 10. 联赛分数排名（LeagueStandings） ==================== */
 .standings-sub {
   margin: 5px 0 0;
-  color: var(--text-3);
-  font-size: 12px;
+  color: var(--ink-3);
+  font-size: 13.5px;
   line-height: 1.45;
 }
 
 .standings-note {
   margin: 3px 0 0;
-  color: var(--text-4);
-  font-size: 11.5px;
+  color: var(--ink-3);
+  font-size: 13px;
 }
 
 .standings-grid {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 14px;
+  gap: 16px;
 }
 
 .standings-panel {
-  border-radius: var(--radius-md);
-  background: var(--surface-2);
-  border: 1px solid var(--border);
+  border-radius: var(--wobble-md);
+  background: var(--paper-soft);
+  border: 1.5px solid rgba(35, 39, 56, 0.2);
   overflow: hidden;
 }
 
 .standings-panel h3 {
   margin: 0;
-  padding: 10px 14px;
-  font-size: 13.5px;
+  padding: 11px 14px;
+  font-family: var(--font-display);
+  font-size: 15.5px;
   font-weight: 700;
-  color: var(--blue-ice);
-  background: rgba(37, 99, 235, 0.12);
-  border-bottom: 1px solid var(--border);
+  color: var(--crayon-blue);
+  background: var(--pastel-blue);
+  border-bottom: 1.5px dashed rgba(35, 39, 56, 0.22);
 }
 
 .standings-list {
@@ -1282,17 +1292,18 @@
 
 .standings-row {
   display: grid;
-  grid-template-columns: 26px minmax(0, 1fr) 54px 44px;
+  grid-template-columns: 28px minmax(0, 1fr) 58px 46px;
   gap: 10px;
   align-items: center;
-  min-height: 50px;
-  padding: 9px 12px;
-  border-bottom: 1px solid rgba(147, 197, 253, 0.07);
+  min-height: 54px;
+  padding: 10px 12px;
+  border-bottom: 1px dashed rgba(35, 39, 56, 0.14);
+  background: var(--paper-surface);
   transition: background 0.18s;
 }
 
 .standings-row:hover {
-  background: rgba(37, 99, 235, 0.1);
+  background: #fffcf0;
 }
 
 .standings-row:last-child {
@@ -1313,21 +1324,21 @@
 }
 
 .standings-team strong {
-  color: var(--text-1);
-  font-size: 13px;
-  font-weight: 600;
+  color: var(--ink);
+  font-size: 15px;
+  font-weight: 700;
   line-height: 1.3;
 }
 
 .standings-team span {
-  color: var(--text-3);
-  font-size: 11.5px;
+  color: var(--ink-3);
+  font-size: 13px;
 }
 
 .standings-cost {
   margin-top: 2px;
-  color: var(--text-4) !important;
-  font-size: 10.5px !important;
+  color: var(--ink-3) !important;
+  font-size: 12px !important;
 }
 
 .standings-score {
@@ -1337,53 +1348,56 @@
 
 .standings-score strong {
   display: block;
-  color: var(--text-1);
-  font-size: 15px;
+  font-family: var(--font-display);
+  color: var(--ink);
+  font-size: 17.5px;
   font-weight: 700;
   line-height: 1.15;
 }
 
 .standings-score span {
   display: block;
-  color: var(--text-4);
-  font-size: 10.5px;
+  color: var(--ink-3);
+  font-size: 12px;
 }
 
 .rank-move {
   justify-self: end;
-  min-width: 36px;
-  padding: 2px 6px;
-  border-radius: var(--radius-pill);
+  min-width: 40px;
+  padding: 2px 7px;
+  border-radius: 999px;
   text-align: center;
-  font-size: 11px;
+  font-family: var(--font-display);
+  font-size: 12.5px;
   font-weight: 700;
   font-variant-numeric: tabular-nums;
-  border: 1px solid transparent;
+  border: 1.5px solid transparent;
 }
 
 .rank-move.up {
-  color: var(--emerald);
-  background: var(--emerald-soft);
-  border-color: rgba(52, 211, 153, 0.25);
+  color: var(--crayon-green);
+  background: var(--pastel-green);
+  border-color: rgba(29, 154, 102, 0.35);
 }
 
 .rank-move.down {
-  color: var(--rose);
-  background: var(--rose-soft);
-  border-color: rgba(251, 113, 133, 0.25);
+  color: var(--crayon-red);
+  background: var(--pastel-red);
+  border-color: rgba(224, 79, 79, 0.35);
 }
 
 .rank-move.neutral {
-  color: var(--text-4);
-  background: rgba(147, 197, 253, 0.06);
+  color: var(--ink-4);
+  background: var(--paper-soft);
 }
 
 /* ==================== 11. 联赛规则 / 竞猜规则（LeagueRules） ==================== */
 .rules-heading {
-  margin: 20px 0 10px;
-  font-size: 15px;
+  margin: 22px 0 10px;
+  font-family: var(--font-display);
+  font-size: 18px;
   font-weight: 700;
-  color: var(--text-1);
+  color: var(--ink);
   display: flex;
   align-items: center;
   gap: 8px;
@@ -1395,73 +1409,79 @@
 
 .rules-heading::before {
   content: "";
-  width: 3px;
-  height: 14px;
-  border-radius: 999px;
-  background: var(--blue-bright);
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--crayon-blue-bright);
+  border: 1.5px solid var(--ink);
   flex-shrink: 0;
 }
 
 .rules {
   margin: 0;
-  padding-left: 18px;
-  color: var(--text-2);
+  padding-left: 20px;
+  color: var(--ink-2);
 }
 
 .rules > li {
-  padding: 5px 0;
-  font-size: 13px;
-  line-height: 1.65;
+  padding: 6px 0;
+  font-size: 15.5px;
+  line-height: 1.8;
 }
 
 .rules > li::marker {
-  color: var(--blue-bright);
-  font-weight: 600;
+  font-family: var(--font-display);
+  color: var(--crayon-blue);
+  font-weight: 700;
 }
 
 .rules strong {
-  color: var(--text-1);
-  font-weight: 600;
+  color: var(--ink);
+  font-weight: 700;
+  background: linear-gradient(180deg, transparent 58%, var(--pastel-yellow-deep) 58%);
+  padding: 0 2px;
 }
 
 .rules ul {
   margin: 4px 0 2px;
   padding-left: 16px;
-  color: var(--text-3);
+  color: var(--ink-3);
 }
 
 .rules ul li {
-  padding: 2px 0;
-  font-size: 12.5px;
+  padding: 3px 0;
+  font-size: 14.5px;
 }
 
 /* ==================== 12. 空状态与加载态 ==================== */
 .empty-state {
-  border: 1px dashed var(--border-hover);
-  border-radius: var(--radius-md);
+  border: 1.5px dashed rgba(35, 39, 56, 0.28);
+  border-radius: var(--wobble-md);
   padding: 28px 16px;
   text-align: center;
-  color: var(--text-3);
-  background: rgba(7, 15, 32, 0.35);
+  color: var(--ink-3);
+  background: var(--paper-soft);
 }
 
 .empty-state .empty-title {
   margin: 0 0 6px;
-  font-size: 14px;
-  font-weight: 600;
-  color: var(--text-1);
+  font-family: var(--font-display);
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--ink);
 }
 
 .empty-state p {
   margin: 4px 0;
-  font-size: 12.5px;
+  font-size: 13px;
 }
 
 .loading {
   padding: 28px 16px;
   text-align: center;
-  color: var(--text-3);
-  font-size: 13px;
+  color: var(--ink-3);
+  font-size: 13.5px;
+  font-weight: 600;
 }
 
 .loading::after {
@@ -1470,8 +1490,8 @@
   width: 14px;
   height: 14px;
   margin-left: 8px;
-  border: 2px solid rgba(147, 197, 253, 0.22);
-  border-top-color: var(--blue-bright);
+  border: 2px solid var(--pastel-blue-deep);
+  border-top-color: var(--crayon-blue);
   border-radius: 50%;
   vertical-align: -2px;
   animation: spin 0.75s linear infinite;
@@ -1482,25 +1502,28 @@
 }
 
 /* ==================== 13. 响应式细节适配 ==================== */
-/* 平板端：联赛排名双列并排更充分利用宽屏 */
 @media (min-width: 680px) and (max-width: 1040px) {
   .standings-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
-/* 中等屏幕：选人统计改为上下堆叠 */
-@media (max-width: 820px) {
-  .ms-layout {
-    grid-template-columns: 1fr;
-  }
-}
-
-/* 移动端 */
 @media (max-width: 768px) {
+  .wr-wrap {
+    padding-top: 16px;
+  }
+
+  .wr-card {
+    padding: 16px 18px;
+  }
+
+  .wr-body p {
+    font-size: 15.5px;
+    line-height: 1.85;
+  }
+
   .card {
-    padding: 16px;
-    border-radius: 14px;
+    padding: 18px 16px;
   }
 
   .card-header {
@@ -1513,16 +1536,16 @@
   }
 
   .gw-badge {
-    min-width: 52px;
+    min-width: 54px;
     padding-right: 12px;
   }
 
   .gw-badge-num {
-    font-size: 18px;
+    font-size: 20px;
   }
 
   .gw-countdown {
-    font-size: 15px;
+    font-size: 17px;
   }
 
   .cw-row.is-open .cw-body {
@@ -1535,8 +1558,17 @@
     grid-template-columns: 1fr;
   }
 
+  .ms-tabs {
+    gap: 5px;
+  }
+
+  .ms-tab {
+    padding: 8px 6px;
+    font-size: 13px;
+  }
+
   .cw-head {
-    grid-template-columns: 32px 46px 50px minmax(0, 1fr) auto 14px;
+    grid-template-columns: 32px 50px 56px minmax(0, 1fr) auto 14px;
     gap: 8px;
     padding: 10px 10px;
   }
@@ -1549,20 +1581,20 @@
   }
 
   .cw-gw {
-    font-size: 12px;
-  }
-
-  .cw-points {
     font-size: 13.5px;
   }
 
+  .cw-points {
+    font-size: 15px;
+  }
+
   .cw-name {
-    font-size: 13px;
+    font-size: 14.5px;
   }
 
   .cw-status {
-    font-size: 10.5px;
-    padding: 2px 7px;
+    font-size: 11.5px;
+    padding: 2px 8px;
   }
 
   .cw-body {
@@ -1570,16 +1602,16 @@
   }
 
   .standings-row {
-    grid-template-columns: 24px minmax(0, 1fr) 48px 38px;
+    grid-template-columns: 26px minmax(0, 1fr) 52px 42px;
     gap: 8px;
-    padding: 8px 10px;
+    padding: 9px 10px;
   }
 }
 
 @media (max-width: 400px) {
   .ms-tab {
-    font-size: 11px;
-    padding: 6px 4px;
+    font-size: 12.5px;
+    padding: 7px 4px;
   }
 
   .ms-tab-icon {
@@ -1587,7 +1619,7 @@
   }
 
   .cw-head {
-    grid-template-columns: 28px 42px 46px minmax(0, 1fr) 14px;
+    grid-template-columns: 30px 48px 54px minmax(0, 1fr) 14px;
   }
 
   .cw-status {
