@@ -1,7 +1,7 @@
 {
   "_generatedBy": "scripts/build-fpl-cache.js",
   "_mode": "real",
-  "_generatedAt": "2026-12-12T08:44:55.406Z",
+  "_generatedAt": "2026-12-16T05:31:13.680Z",
   "_note": "本文件为构建产物，由脚本生成后随仓库提交，前端只读；不要手工编辑。逐轮结算状态见各 squad 的 status 字段。全部数据均来自 FPL 官方 API，无任何 Mock 兜底。",
   "_failures": [],
   "squads": [
@@ -1566,6 +1566,115 @@
       "benchCounted": false,
       "status": "settled",
       "fetchedAt": "2026-12-12T08:44:55.403Z"
+    },
+    {
+      "gameweek": 15,
+      "fplId": "28651",
+      "totalPoints": 94,
+      "grossPoints": 94,
+      "transferCost": 0,
+      "captain": "Haaland",
+      "viceCaptain": "Gabriel",
+      "players": [
+        {
+          "name": "Raya",
+          "position": "GK",
+          "club": "ARS",
+          "points": 2
+        },
+        {
+          "name": "Tarkowski",
+          "position": "DEF",
+          "club": "EVE",
+          "points": 3
+        },
+        {
+          "name": "Gabriel",
+          "position": "DEF",
+          "club": "ARS",
+          "points": 2,
+          "isViceCaptain": true
+        },
+        {
+          "name": "De Cuyper",
+          "position": "DEF",
+          "club": "BHA",
+          "points": 2
+        },
+        {
+          "name": "Manzambi",
+          "position": "MID",
+          "club": "AVL",
+          "points": 11
+        },
+        {
+          "name": "Rogers",
+          "position": "MID",
+          "club": "CHE",
+          "points": 10
+        },
+        {
+          "name": "Groß",
+          "position": "MID",
+          "club": "BHA",
+          "points": 10
+        },
+        {
+          "name": "Belloumi",
+          "position": "MID",
+          "club": "HUL",
+          "points": 1
+        },
+        {
+          "name": "Calvert-Lewin",
+          "position": "FWD",
+          "club": "LEE",
+          "points": 2
+        },
+        {
+          "name": "Haaland",
+          "position": "FWD",
+          "club": "MCI",
+          "points": 12,
+          "isCaptain": true
+        },
+        {
+          "name": "N.Jackson",
+          "position": "FWD",
+          "club": "AVL",
+          "points": 20
+        }
+      ],
+      "bench": [
+        {
+          "name": "Tzolakis",
+          "position": "GK",
+          "club": "HUL",
+          "points": 10
+        },
+        {
+          "name": "Cunha",
+          "position": "MID",
+          "club": "MUN",
+          "points": 0
+        },
+        {
+          "name": "Calafiori",
+          "position": "DEF",
+          "club": "ARS",
+          "points": 5
+        },
+        {
+          "name": "Hume",
+          "position": "DEF",
+          "club": "SUN",
+          "points": 4
+        }
+      ],
+      "benchPoints": 0,
+      "benchCounted": true,
+      "status": "settled",
+      "fetchedAt": "2026-12-16T05:31:13.675Z"
     }
   ]
 }
