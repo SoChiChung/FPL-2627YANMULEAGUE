@@ -1,9 +1,9 @@
 {
   "_generatedBy": "scripts/build-weekly-report.js",
-  "_generatedAt": "2026-12-12T19:40:03.447Z",
-  "gameweek": 15,
-  "style": "钱钟书",
+  "_generatedAt": "2026-12-19T14:43:32.708Z",
+  "gameweek": 16,
+  "style": "江户川乱步",
   "model": "deepseek-chat",
-  "title": "GW15 总结",
-  "content": "GW15 的转会市场像一场小型的人口迁徙：338 人中有 137 人挪了窝，仿佛围城里城外的人同时动了搬家的念头。Ajer（£4.6m）以 24 人领跑转入榜，Groß（£6.3m）20 人随后，De Cuyper（£5.7m）与 Gibbs-White（£8.0m）各 19 人并肩。买人如点菜，价廉者先动筷，至于滋味如何，要等周末才晓得。\n\n队长一栏更像一场选举。Haaland（£15.8m）独得 243 票，近乎压倒性的民意，其余候选人 B.Fernandes 20 票、Isak 17 票、Wirtz 13 票，加起来不过是陪衬的掌声。有趣的是 B.Fernandes 同时出现在转出榜上，18 人送他出门，20 人却把袖标交给他——同一枚硬币的两面，人心的分歧总比数据更耐看。\n\n转出最多的是 Konsa（£4.7m）25 人，Hill 与 N.Jackson 各 20 人，像退租的房客，走得干脆。持有率方面，Haaland 以 89.3%（302 人）稳坐头把交椅，De Cuyper 70.1%、Groß 67.2%、Wirtz 63.3% 紧随，N.Jackson 与 Tavernier 同为 55.3%，恰好凑成一对难兄难弟。众人挤在同一条船上，风浪来时，连摇晃的姿势都相似。"
+  "title": "GW16 总结",
+  "content": "GW16，三百三十八名观测者中，有一百五十七人挪动了棋子——这数字本身便是一道密室的门缝。转入之最，Evanilson(BOU/FWD, £6.8m)得三十六人青睐，Ødegaard(ARS/MID, £6.7m)三十人，Calvert-Lewin(LEE/FWD, £6.4m)二十六人，Muharemović(LEE/DEF, £5.4m)二十一人。他们像嗅到血腥的猎犬，齐齐涌向同一扇门。\n\n队长之选更是诡谲：Haaland(MCI/FWD, £15.8m)竟被二百三十五人的手指按住，仿佛那名字是唯一能镇住密室的符咒；Evanilson二十四人、De Cuyper(BHA/DEF, £5.7m)十五人、Isak(LIV/FWD, £9.3m)十一人，不过是符咒旁散落的几枚指纹。转出者则以N.Jackson(AVL/FWD, £7.1m)二十九人为首，Van Hecke(TOT/DEF, £5.2m)二十六人、Isak二十四人、Barnes(NEW/MID, £6.5m)二十一人——有人悄无声息地退场，像椅子上的影子被移走。\n\n持有率之榜，Haaland以89.1%（三百零一人）高悬如月，De Cuyper 72.2%、Groß 71.6%、Tavernier 64.5%、Wirtz 64.2%、Rogers 51.5%依次排列，是密室里六盏不肯熄灭的灯。真相尚未揭晓，但所有人都已押上自己的名字——而谜底，只在下一轮的门后静静等候。"
 }
