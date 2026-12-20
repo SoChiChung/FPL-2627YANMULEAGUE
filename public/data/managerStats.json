@@ -1,7 +1,7 @@
 {
   "_generatedBy": "scripts/build-manager-stats.js",
   "_mode": "real",
-  "_generatedAt": "2026-12-19T14:43:30.128Z",
+  "_generatedAt": "2026-12-20T00:41:43.861Z",
   "_note": "本文件为构建产物。队长/转入/转出/持有率均来自 FPL 官方 API 的真实 picks 数据。统计轮次按官方 DDL 已过判定，不等待比赛结算；转会统计只纳入本轮 event_transfers > 0 的成员（开野卡/免费转会的成员本轮 event_transfers 恒为 0，故被自动排除）。",
   "_failures": [],
   "gameweek": 16,
@@ -47,7 +47,7 @@
         "name": "Silva",
         "club": "BOU",
         "position": "DEF",
-        "price": 5.2,
+        "price": 5.3,
         "count": 17
       }
     ],
@@ -73,7 +73,7 @@
         "name": "Isak",
         "club": "LIV",
         "position": "FWD",
-        "price": 9.3,
+        "price": 9.2,
         "count": 24
       },
       {
@@ -99,7 +99,7 @@
         "name": "Haaland",
         "club": "MCI",
         "position": "FWD",
-        "price": 15.8,
+        "price": 15.9,
         "count": 235
       },
       {
@@ -115,7 +115,7 @@
         "name": "De Cuyper",
         "club": "BHA",
         "position": "DEF",
-        "price": 5.7,
+        "price": 5.8,
         "count": 15
       },
       {
@@ -123,7 +123,7 @@
         "name": "Isak",
         "club": "LIV",
         "position": "FWD",
-        "price": 9.3,
+        "price": 9.2,
         "count": 11
       },
       {
@@ -141,7 +141,7 @@
         "name": "Haaland",
         "club": "MCI",
         "position": "FWD",
-        "price": 15.8,
+        "price": 15.9,
         "count": 301,
         "pct": "89.1"
       },
@@ -150,7 +150,7 @@
         "name": "De Cuyper",
         "club": "BHA",
         "position": "DEF",
-        "price": 5.7,
+        "price": 5.8,
         "count": 244,
         "pct": "72.2"
       },
