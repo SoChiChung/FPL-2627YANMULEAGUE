@@ -1,6 +1,6 @@
 {
   "source": "FPL API leagues-classic/12968/standings",
-  "updatedAt": "2026-12-22T15:58:19.181Z",
+  "updatedAt": "2026-12-24T07:19:43.960Z",
   "_note": "单轮成绩（event_total_net）= FPL 毛分（event_total）+ 当轮转会扣分（event_transfers_cost）。联赛口径，2026-11-19 定。",
   "_gameweek": 16,
   "league": {
@@ -2778,7 +2778,7 @@
     {
       "club_badge_src": null,
       "entry": 557811,
-      "entry_name": "Botany Wanderers",
+      "entry_name": "Maybe Mbaye",
       "event_total": 100,
       "last_rank": 151,
       "player_name": "Eddie Chen",
