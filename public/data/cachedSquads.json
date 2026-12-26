@@ -1,7 +1,7 @@
 {
   "_generatedBy": "scripts/build-fpl-cache.js",
   "_mode": "real",
-  "_generatedAt": "2026-12-16T05:31:13.680Z",
+  "_generatedAt": "2026-12-26T08:34:10.650Z",
   "_note": "本文件为构建产物，由脚本生成后随仓库提交，前端只读；不要手工编辑。逐轮结算状态见各 squad 的 status 字段。全部数据均来自 FPL 官方 API，无任何 Mock 兜底。",
   "_failures": [],
   "squads": [
@@ -1675,6 +1675,119 @@
       "benchCounted": true,
       "status": "settled",
       "fetchedAt": "2026-12-16T05:31:13.675Z"
+    },
+    {
+      "gameweek": 16,
+      "fplId": "1151081",
+      "totalPoints": 135,
+      "grossPoints": 135,
+      "transferCost": 0,
+      "captain": "Haaland",
+      "viceCaptain": "Groß",
+      "players": [
+        {
+          "name": "Verbruggen",
+          "position": "GK",
+          "club": "BHA",
+          "points": 8
+        },
+        {
+          "name": "Bogle",
+          "position": "DEF",
+          "club": "LEE",
+          "points": 7
+        },
+        {
+          "name": "De Cuyper",
+          "position": "DEF",
+          "club": "BHA",
+          "points": 14
+        },
+        {
+          "name": "Silva",
+          "position": "DEF",
+          "club": "BOU",
+          "points": 10
+        },
+        {
+          "name": "B.Fernandes",
+          "position": "MID",
+          "club": "MUN",
+          "points": 15
+        },
+        {
+          "name": "Barnes",
+          "position": "MID",
+          "club": "NEW",
+          "points": 18
+        },
+        {
+          "name": "Groß",
+          "position": "MID",
+          "club": "BHA",
+          "points": 8,
+          "isViceCaptain": true
+        },
+        {
+          "name": "Wirtz",
+          "position": "MID",
+          "club": "LIV",
+          "points": 6
+        },
+        {
+          "name": "N.Jackson",
+          "position": "FWD",
+          "club": "AVL",
+          "points": 2
+        },
+        {
+          "name": "Haaland",
+          "position": "FWD",
+          "club": "MCI",
+          "points": 39,
+          "isCaptain": true
+        },
+        {
+          "name": "Havertz",
+          "position": "FWD",
+          "club": "ARS",
+          "points": 8
+        }
+      ],
+      "bench": [
+        {
+          "name": "Sels",
+          "position": "GK",
+          "club": "NFO",
+          "points": 0,
+          "uncountedPoints": 2
+        },
+        {
+          "name": "McNeil",
+          "position": "MID",
+          "club": "CRY",
+          "points": 0,
+          "uncountedPoints": 1
+        },
+        {
+          "name": "van Ewijk",
+          "position": "DEF",
+          "club": "COV",
+          "points": 0,
+          "uncountedPoints": 2
+        },
+        {
+          "name": "Greaves",
+          "position": "DEF",
+          "club": "IPS",
+          "points": 0,
+          "uncountedPoints": 1
+        }
+      ],
+      "benchPoints": 6,
+      "benchCounted": false,
+      "status": "settled",
+      "fetchedAt": "2026-12-26T08:34:10.645Z"
     }
   ]
 }

@@ -265,6 +265,13 @@
       "wechatName": "利兹门神特夯福德",
       "avatarBaseName": "GW15",
       "awardImageBaseName": "GW15"
+    },
+    {
+      "gameweek": 16,
+      "fplId": "1151081",
+      "wechatName": "Captain Havertz",
+      "avatarBaseName": "GW16",
+      "awardImageBaseName": "GW16"
     }
   ],
   "picks3WeeklyWinners": [
@@ -289,7 +296,7 @@
   ],
   "picks3PrizePool": {
     "basePrizePerWeek": 5,
-    "currentGameweek": 15
+    "currentGameweek": 16
   },
   "predictionLeaderboard": {
     "totalPrizePool": 190,
