@@ -272,6 +272,13 @@
       "wechatName": "Captain Havertz",
       "avatarBaseName": "GW16",
       "awardImageBaseName": "GW16"
+    },
+    {
+      "gameweek": 17,
+      "fplId": "6867",
+      "wechatName": "扎卡反黑小组",
+      "avatarBaseName": "GW17",
+      "awardImageBaseName": "GW17"
     }
   ],
   "picks3WeeklyWinners": [
@@ -296,7 +303,7 @@
   ],
   "picks3PrizePool": {
     "basePrizePerWeek": 5,
-    "currentGameweek": 16
+    "currentGameweek": 17
   },
   "predictionLeaderboard": {
     "totalPrizePool": 190,
