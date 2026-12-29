@@ -1,7 +1,7 @@
 {
   "_generatedBy": "scripts/build-fpl-cache.js",
   "_mode": "real",
-  "_generatedAt": "2026-12-26T08:34:10.650Z",
+  "_generatedAt": "2026-12-29T04:49:15.139Z",
   "_note": "本文件为构建产物，由脚本生成后随仓库提交，前端只读；不要手工编辑。逐轮结算状态见各 squad 的 status 字段。全部数据均来自 FPL 官方 API，无任何 Mock 兜底。",
   "_failures": [],
   "squads": [
@@ -1788,6 +1788,115 @@
       "benchCounted": false,
       "status": "settled",
       "fetchedAt": "2026-12-26T08:34:10.645Z"
+    },
+    {
+      "gameweek": 17,
+      "fplId": "6867",
+      "totalPoints": 98,
+      "grossPoints": 102,
+      "transferCost": 4,
+      "captain": "Rogers",
+      "viceCaptain": "Haaland",
+      "players": [
+        {
+          "name": "Verbruggen",
+          "position": "GK",
+          "club": "BHA",
+          "points": 7
+        },
+        {
+          "name": "Egan",
+          "position": "DEF",
+          "club": "HUL",
+          "points": 8
+        },
+        {
+          "name": "Kayode",
+          "position": "DEF",
+          "club": "BRE",
+          "points": 6
+        },
+        {
+          "name": "Bogle",
+          "position": "DEF",
+          "club": "LEE",
+          "points": 3
+        },
+        {
+          "name": "De Cuyper",
+          "position": "DEF",
+          "club": "BHA",
+          "points": 10
+        },
+        {
+          "name": "Jacquet",
+          "position": "DEF",
+          "club": "LIV",
+          "points": 2
+        },
+        {
+          "name": "Anthony",
+          "position": "MID",
+          "club": "BRE",
+          "points": 3
+        },
+        {
+          "name": "Rogers",
+          "position": "MID",
+          "club": "CHE",
+          "points": 10,
+          "isCaptain": true
+        },
+        {
+          "name": "Dewsbury-Hall",
+          "position": "MID",
+          "club": "EVE",
+          "points": 2
+        },
+        {
+          "name": "João Pedro",
+          "position": "FWD",
+          "club": "CHE",
+          "points": 17
+        },
+        {
+          "name": "Haaland",
+          "position": "FWD",
+          "club": "MCI",
+          "points": 12,
+          "isViceCaptain": true
+        }
+      ],
+      "bench": [
+        {
+          "name": "Raya",
+          "position": "GK",
+          "club": "ARS",
+          "points": 2
+        },
+        {
+          "name": "Kostoulas",
+          "position": "FWD",
+          "club": "BHA",
+          "points": 11
+        },
+        {
+          "name": "Doku",
+          "position": "MID",
+          "club": "MCI",
+          "points": 8
+        },
+        {
+          "name": "Wirtz",
+          "position": "MID",
+          "club": "LIV",
+          "points": 1
+        }
+      ],
+      "benchPoints": 0,
+      "benchCounted": true,
+      "status": "settled",
+      "fetchedAt": "2026-12-29T04:49:15.138Z"
     }
   ]
 }
