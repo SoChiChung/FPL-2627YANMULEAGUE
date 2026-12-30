@@ -1,6 +1,6 @@
 {
   "source": "FPL API leagues-classic/12968/standings",
-  "updatedAt": "2026-12-30T00:50:02.928Z",
+  "updatedAt": "2026-12-30T07:29:52.193Z",
   "_note": "单轮成绩（event_total_net）= FPL 毛分（event_total）+ 当轮转会扣分（event_transfers_cost）。联赛口径，2026-11-19 定。",
   "_gameweek": 18,
   "league": {
@@ -1208,7 +1208,7 @@
       "entry_name": "FRANCISTASY",
       "event_total": 15,
       "last_rank": 152,
-      "player_name": "复仇者集合 罗杰斯队长",
+      "player_name": "Avengers assemble 罗杰斯队长",
       "rank": 157,
       "rank_sort": 157,
       "total": 1054,
