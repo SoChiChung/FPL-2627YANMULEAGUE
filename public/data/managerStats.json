@@ -1,7 +1,7 @@
 {
   "_generatedBy": "scripts/build-manager-stats.js",
   "_mode": "real",
-  "_generatedAt": "2026-12-29T19:15:08.875Z",
+  "_generatedAt": "2026-12-30T00:50:03.270Z",
   "_note": "本文件为构建产物。队长/转入/转出/持有率均来自 FPL 官方 API 的真实 picks 数据。统计轮次按官方 DDL 已过判定，不等待比赛结算；转会统计只纳入本轮 event_transfers > 0 的成员（开野卡/免费转会的成员本轮 event_transfers 恒为 0，故被自动排除）。",
   "_failures": [],
   "gameweek": 18,
@@ -31,7 +31,7 @@
         "name": "Ødegaard",
         "club": "ARS",
         "position": "MID",
-        "price": 6.8,
+        "price": 6.9,
         "count": 12
       },
       {
@@ -39,7 +39,7 @@
         "name": "Calvert-Lewin",
         "club": "LEE",
         "position": "FWD",
-        "price": 6.5,
+        "price": 6.6,
         "count": 9
       },
       {
@@ -65,7 +65,7 @@
         "name": "Evanilson",
         "club": "BOU",
         "position": "FWD",
-        "price": 6.6,
+        "price": 6.5,
         "count": 15
       },
       {
@@ -73,7 +73,7 @@
         "name": "Barry",
         "club": "EVE",
         "position": "FWD",
-        "price": 5.7,
+        "price": 5.6,
         "count": 14
       },
       {
@@ -107,7 +107,7 @@
         "name": "B.Fernandes",
         "club": "MUN",
         "position": "MID",
-        "price": 11.7,
+        "price": 11.8,
         "count": 34
       },
       {
@@ -123,7 +123,7 @@
         "name": "Thiago",
         "club": "BRE",
         "position": "FWD",
-        "price": 7.9,
+        "price": 8,
         "count": 16
       },
       {
@@ -150,7 +150,7 @@
         "name": "De Cuyper",
         "club": "BHA",
         "position": "DEF",
-        "price": 5.8,
+        "price": 5.9,
         "count": 252,
         "pct": "74.3"
       },
@@ -177,7 +177,7 @@
         "name": "Wirtz",
         "club": "LIV",
         "position": "MID",
-        "price": 8.1,
+        "price": 8,
         "count": 182,
         "pct": "53.7"
       },
@@ -222,7 +222,7 @@
         "name": "Calvert-Lewin",
         "club": "LEE",
         "position": "FWD",
-        "price": 6.5,
+        "price": 6.6,
         "count": 130,
         "pct": "38.3"
       }
