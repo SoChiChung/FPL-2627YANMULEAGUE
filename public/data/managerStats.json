@@ -1,7 +1,7 @@
 {
   "_generatedBy": "scripts/build-manager-stats.js",
   "_mode": "real",
-  "_generatedAt": "2026-12-30T00:50:03.270Z",
+  "_generatedAt": "2026-12-31T01:58:26.555Z",
   "_note": "本文件为构建产物。队长/转入/转出/持有率均来自 FPL 官方 API 的真实 picks 数据。统计轮次按官方 DDL 已过判定，不等待比赛结算；转会统计只纳入本轮 event_transfers > 0 的成员（开野卡/免费转会的成员本轮 event_transfers 恒为 0，故被自动排除）。",
   "_failures": [],
   "gameweek": 18,
@@ -15,7 +15,7 @@
         "name": "João Pedro",
         "club": "CHE",
         "position": "FWD",
-        "price": 7.7,
+        "price": 7.8,
         "count": 31
       },
       {
@@ -23,7 +23,7 @@
         "name": "Barnes",
         "club": "NEW",
         "position": "MID",
-        "price": 6.7,
+        "price": 6.8,
         "count": 13
       },
       {
@@ -47,7 +47,7 @@
         "name": "Manzambi",
         "club": "AVL",
         "position": "MID",
-        "price": 6.3,
+        "price": 6.4,
         "count": 8
       }
     ],
@@ -57,7 +57,7 @@
         "name": "Calafiori",
         "club": "ARS",
         "position": "DEF",
-        "price": 5.5,
+        "price": 5.4,
         "count": 16
       },
       {
@@ -81,7 +81,7 @@
         "name": "Tavernier",
         "club": "BOU",
         "position": "MID",
-        "price": 6.7,
+        "price": 6.6,
         "count": 13
       },
       {
@@ -115,7 +115,7 @@
         "name": "João Pedro",
         "club": "CHE",
         "position": "FWD",
-        "price": 7.7,
+        "price": 7.8,
         "count": 17
       },
       {
@@ -131,7 +131,7 @@
         "name": "Barnes",
         "club": "NEW",
         "position": "MID",
-        "price": 6.7,
+        "price": 6.8,
         "count": 5
       }
     ],
@@ -195,7 +195,7 @@
         "name": "Barnes",
         "club": "NEW",
         "position": "MID",
-        "price": 6.7,
+        "price": 6.8,
         "count": 142,
         "pct": "41.9"
       },
@@ -213,7 +213,7 @@
         "name": "João Pedro",
         "club": "CHE",
         "position": "FWD",
-        "price": 7.7,
+        "price": 7.8,
         "count": 131,
         "pct": "38.6"
       },
