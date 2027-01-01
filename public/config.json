@@ -279,6 +279,13 @@
       "wechatName": "扎卡反黑小组",
       "avatarBaseName": "GW17",
       "awardImageBaseName": "GW17"
+    },
+    {
+      "gameweek": 18,
+      "fplId": "15042",
+      "wechatName": "小新 Jerry",
+      "avatarBaseName": "GW18",
+      "awardImageBaseName": "GW18"
     }
   ],
   "picks3WeeklyWinners": [
@@ -303,7 +310,7 @@
   ],
   "picks3PrizePool": {
     "basePrizePerWeek": 5,
-    "currentGameweek": 17
+    "currentGameweek": 18
   },
   "predictionLeaderboard": {
     "totalPrizePool": 190,
