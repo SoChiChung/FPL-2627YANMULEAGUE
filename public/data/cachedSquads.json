@@ -1,7 +1,7 @@
 {
   "_generatedBy": "scripts/build-fpl-cache.js",
   "_mode": "real",
-  "_generatedAt": "2026-12-29T04:49:15.139Z",
+  "_generatedAt": "2027-01-01T11:50:21.745Z",
   "_note": "本文件为构建产物，由脚本生成后随仓库提交，前端只读；不要手工编辑。逐轮结算状态见各 squad 的 status 字段。全部数据均来自 FPL 官方 API，无任何 Mock 兜底。",
   "_failures": [],
   "squads": [
@@ -1897,6 +1897,119 @@
       "benchCounted": true,
       "status": "settled",
       "fetchedAt": "2026-12-29T04:49:15.138Z"
+    },
+    {
+      "gameweek": 18,
+      "fplId": "15042",
+      "totalPoints": 108,
+      "grossPoints": 108,
+      "transferCost": 0,
+      "captain": "B.Fernandes",
+      "viceCaptain": "Thiago",
+      "players": [
+        {
+          "name": "Verbruggen",
+          "position": "GK",
+          "club": "BHA",
+          "points": 2
+        },
+        {
+          "name": "Muharemović",
+          "position": "DEF",
+          "club": "LEE",
+          "points": 6
+        },
+        {
+          "name": "Gabriel",
+          "position": "DEF",
+          "club": "ARS",
+          "points": 2
+        },
+        {
+          "name": "Silva",
+          "position": "DEF",
+          "club": "BOU",
+          "points": 9
+        },
+        {
+          "name": "B.Fernandes",
+          "position": "MID",
+          "club": "MUN",
+          "points": 16,
+          "isCaptain": true
+        },
+        {
+          "name": "Wirtz",
+          "position": "MID",
+          "club": "LIV",
+          "points": 16
+        },
+        {
+          "name": "Rogers",
+          "position": "MID",
+          "club": "CHE",
+          "points": 16
+        },
+        {
+          "name": "Barnes",
+          "position": "MID",
+          "club": "NEW",
+          "points": 15
+        },
+        {
+          "name": "Thiago",
+          "position": "FWD",
+          "club": "BRE",
+          "points": 15,
+          "isViceCaptain": true
+        },
+        {
+          "name": "João Pedro",
+          "position": "FWD",
+          "club": "CHE",
+          "points": 5
+        },
+        {
+          "name": "Calvert-Lewin",
+          "position": "FWD",
+          "club": "LEE",
+          "points": 6
+        }
+      ],
+      "bench": [
+        {
+          "name": "Kinsky",
+          "position": "GK",
+          "club": "TOT",
+          "points": 0,
+          "uncountedPoints": 3
+        },
+        {
+          "name": "Groß",
+          "position": "MID",
+          "club": "BHA",
+          "points": 0,
+          "uncountedPoints": 5
+        },
+        {
+          "name": "Jacquet",
+          "position": "DEF",
+          "club": "LIV",
+          "points": 0,
+          "uncountedPoints": 1
+        },
+        {
+          "name": "Hume",
+          "position": "DEF",
+          "club": "SUN",
+          "points": 0,
+          "uncountedPoints": 1
+        }
+      ],
+      "benchPoints": 10,
+      "benchCounted": false,
+      "status": "settled",
+      "fetchedAt": "2027-01-01T11:50:21.743Z"
     }
   ]
 }
