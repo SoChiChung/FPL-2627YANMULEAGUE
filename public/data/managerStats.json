@@ -1,13 +1,13 @@
 {
   "_generatedBy": "scripts/build-manager-stats.js",
   "_mode": "real",
-  "_generatedAt": "2027-01-01T03:20:24.422Z",
+  "_generatedAt": "2027-01-02T00:37:40.986Z",
   "_note": "本文件为构建产物。队长/转入/转出/持有率均来自 FPL 官方 API 的真实 picks 数据。统计轮次按官方 DDL 已过判定，不等待比赛结算；转会统计只纳入本轮 event_transfers > 0 的成员（开野卡/免费转会的成员本轮 event_transfers 恒为 0，故被自动排除）。",
   "_failures": [],
-  "gameweek": 18,
-  "previousGameweek": 17,
+  "gameweek": 19,
+  "previousGameweek": 18,
   "participantCount": 339,
-  "transferSampleCount": 119,
+  "transferSampleCount": 143,
   "stats": {
     "transfersIn": [
       {
@@ -15,24 +15,32 @@
         "name": "João Pedro",
         "club": "CHE",
         "position": "FWD",
-        "price": 7.8,
+        "price": 7.9,
+        "count": 33
+      },
+      {
+        "id": 362,
+        "name": "Jacquet",
+        "club": "LIV",
+        "position": "DEF",
+        "price": 5.4,
         "count": 31
       },
       {
-        "id": 453,
-        "name": "Barnes",
-        "club": "NEW",
+        "id": 366,
+        "name": "Wirtz",
+        "club": "LIV",
         "position": "MID",
-        "price": 6.8,
-        "count": 13
+        "price": 8.2,
+        "count": 29
       },
       {
-        "id": 15,
-        "name": "Ødegaard",
-        "club": "ARS",
+        "id": 368,
+        "name": "Szoboszlai",
+        "club": "LIV",
         "position": "MID",
         "price": 6.9,
-        "count": 12
+        "count": 18
       },
       {
         "id": 346,
@@ -40,67 +48,17 @@
         "club": "LEE",
         "position": "FWD",
         "price": 6.6,
-        "count": 9
-      },
-      {
-        "id": 53,
-        "name": "Manzambi",
-        "club": "AVL",
-        "position": "MID",
-        "price": 6.4,
-        "count": 8
+        "count": 16
       }
     ],
     "transfersOut": [
-      {
-        "id": 8,
-        "name": "Calafiori",
-        "club": "ARS",
-        "position": "DEF",
-        "price": 5.4,
-        "count": 16
-      },
-      {
-        "id": 79,
-        "name": "Evanilson",
-        "club": "BOU",
-        "position": "FWD",
-        "price": 6.5,
-        "count": 15
-      },
-      {
-        "id": 249,
-        "name": "Barry",
-        "club": "EVE",
-        "position": "FWD",
-        "price": 5.6,
-        "count": 14
-      },
       {
         "id": 68,
         "name": "Tavernier",
         "club": "BOU",
         "position": "MID",
-        "price": 6.6,
-        "count": 13
-      },
-      {
-        "id": 480,
-        "name": "Gibbs-White",
-        "club": "NFO",
-        "position": "MID",
-        "price": 7.9,
-        "count": 12
-      }
-    ],
-    "captains": [
-      {
-        "id": 411,
-        "name": "Haaland",
-        "club": "MCI",
-        "position": "FWD",
-        "price": 15.9,
-        "count": 227
+        "price": 6.5,
+        "count": 42
       },
       {
         "id": 426,
@@ -108,15 +66,23 @@
         "club": "MUN",
         "position": "MID",
         "price": 11.8,
-        "count": 34
+        "count": 17
       },
       {
-        "id": 165,
-        "name": "João Pedro",
-        "club": "CHE",
+        "id": 79,
+        "name": "Evanilson",
+        "club": "BOU",
         "position": "FWD",
-        "price": 7.8,
+        "price": 6.4,
         "count": 17
+      },
+      {
+        "id": 60,
+        "name": "Hill",
+        "club": "BOU",
+        "position": "DEF",
+        "price": 5.9,
+        "count": 15
       },
       {
         "id": 106,
@@ -124,15 +90,49 @@
         "club": "BRE",
         "position": "FWD",
         "price": 8,
-        "count": 16
+        "count": 14
+      }
+    ],
+    "captains": [
+      {
+        "id": 366,
+        "name": "Wirtz",
+        "club": "LIV",
+        "position": "MID",
+        "price": 8.2,
+        "count": 151
       },
       {
-        "id": 453,
-        "name": "Barnes",
-        "club": "NEW",
+        "id": 411,
+        "name": "Haaland",
+        "club": "MCI",
+        "position": "FWD",
+        "price": 15.9,
+        "count": 110
+      },
+      {
+        "id": 379,
+        "name": "Isak",
+        "club": "LIV",
+        "position": "FWD",
+        "price": 9,
+        "count": 12
+      },
+      {
+        "id": 165,
+        "name": "João Pedro",
+        "club": "CHE",
+        "position": "FWD",
+        "price": 7.9,
+        "count": 9
+      },
+      {
+        "id": 426,
+        "name": "B.Fernandes",
+        "club": "MUN",
         "position": "MID",
-        "price": 6.8,
-        "count": 5
+        "price": 11.8,
+        "count": 8
       }
     ],
     "ownership": [
@@ -142,8 +142,17 @@
         "club": "MCI",
         "position": "FWD",
         "price": 15.9,
-        "count": 298,
-        "pct": "87.9"
+        "count": 287,
+        "pct": "84.7"
+      },
+      {
+        "id": 366,
+        "name": "Wirtz",
+        "club": "LIV",
+        "position": "MID",
+        "price": 8.2,
+        "count": 253,
+        "pct": "74.6"
       },
       {
         "id": 115,
@@ -151,8 +160,8 @@
         "club": "BHA",
         "position": "DEF",
         "price": 5.9,
-        "count": 252,
-        "pct": "74.3"
+        "count": 245,
+        "pct": "72.3"
       },
       {
         "id": 124,
@@ -160,8 +169,8 @@
         "club": "BHA",
         "position": "MID",
         "price": 6.4,
-        "count": 221,
-        "pct": "65.2"
+        "count": 222,
+        "pct": "65.5"
       },
       {
         "id": 40,
@@ -169,17 +178,17 @@
         "club": "CHE",
         "position": "MID",
         "price": 8.2,
-        "count": 190,
-        "pct": "56.0"
+        "count": 174,
+        "pct": "51.3"
       },
       {
-        "id": 366,
-        "name": "Wirtz",
-        "club": "LIV",
-        "position": "MID",
-        "price": 8.1,
-        "count": 182,
-        "pct": "53.7"
+        "id": 165,
+        "name": "João Pedro",
+        "club": "CHE",
+        "position": "FWD",
+        "price": 7.9,
+        "count": 168,
+        "pct": "49.6"
       },
       {
         "id": 1,
@@ -187,17 +196,8 @@
         "club": "ARS",
         "position": "GK",
         "price": 6.2,
-        "count": 149,
-        "pct": "44.0"
-      },
-      {
-        "id": 453,
-        "name": "Barnes",
-        "club": "NEW",
-        "position": "MID",
-        "price": 6.8,
-        "count": 142,
-        "pct": "41.9"
+        "count": 158,
+        "pct": "46.6"
       },
       {
         "id": 334,
@@ -205,17 +205,8 @@
         "club": "LEE",
         "position": "DEF",
         "price": 5.6,
-        "count": 140,
-        "pct": "41.3"
-      },
-      {
-        "id": 165,
-        "name": "João Pedro",
-        "club": "CHE",
-        "position": "FWD",
-        "price": 7.8,
-        "count": 131,
-        "pct": "38.6"
+        "count": 154,
+        "pct": "45.4"
       },
       {
         "id": 346,
@@ -223,8 +214,17 @@
         "club": "LEE",
         "position": "FWD",
         "price": 6.6,
-        "count": 130,
-        "pct": "38.3"
+        "count": 138,
+        "pct": "40.7"
+      },
+      {
+        "id": 453,
+        "name": "Barnes",
+        "club": "NEW",
+        "position": "MID",
+        "price": 6.8,
+        "count": 135,
+        "pct": "39.8"
       }
     ]
   }
